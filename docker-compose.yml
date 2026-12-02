@@ -4,6 +4,8 @@ networks:
     driver: bridge
 volumes:
   redpanda: null
+# Memory caps add up to ~3.9 GiB, under the 4 GiB limit. CPU is limited to 2 by Docker Desktop
+# (Settings -> Resources); no per-service CPU caps, so the consumer can use what it needs at peak.
 services:
   redpanda:
     command:
@@ -22,6 +24,7 @@ services:
       - --default-log-level=info
     image: docker.redpanda.com/redpandadata/redpanda:v26.2.5
     container_name: redpanda
+    mem_limit: 1536m   # --memory 1G for Redpanda itself, plus room for the process around it
     volumes:
       - redpanda:/var/lib/redpanda/data
     networks:
@@ -38,6 +41,7 @@ services:
       retries: 20
   console:
     container_name: redpanda-console
+    mem_limit: 256m
     image: docker.redpanda.com/redpandadata/console:v3.13.0
     networks:
       - dp3_network
@@ -62,6 +66,7 @@ services:
   redis:
     image: redis:8.10.2
     container_name: redis
+    mem_limit: 640m    # maxmemory 512mb of data, plus room for Redis itself
     command: ["redis-server", "--maxmemory", "512mb", "--maxmemory-policy", "volatile-ttl"]
     ports:
       - 6379:6379
@@ -71,6 +76,7 @@ services:
     build: ./producer
     pull_policy: build   # rebuild on every `docker compose up` so code changes are picked up
     container_name: producer
+    mem_limit: 512m
     environment:
       KAFKA_BROKER: redpanda:9092
       WS_HOST: ws://8zbjmo41-data.pods.uvarc.io
@@ -87,6 +93,7 @@ services:
     build: ./consumer
     pull_policy: build   # rebuild on every `docker compose up` so code changes are picked up
     container_name: consumer
+    mem_limit: 1g
     environment:
       KAFKA_BROKER: redpanda:9092
       REDIS_HOST: redis
