@@ -1,0 +1,778 @@
+20:13:59 [notes] reading notes with nvidia/nemotron-3.5-lightning-30b-a3b, 2 at a time
+20:13:59 [consumer] waiting for swipes
+20:14:00 [sender] waiting for alerts
+20:14:09 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:14:19 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:14:29 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:14:39 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:14:49 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:14:59 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:15:09 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:15:19 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:15:29 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:15:39 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:15:49 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:15:59 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:16:09 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:16:19 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:16:29 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:16:39 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:16:49 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:16:59 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:17:09 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:17:19 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:17:29 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:17:39 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:17:49 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:17:59 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:18:09 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:18:19 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:18:29 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:18:39 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:18:49 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:18:59 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:19:09 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:19:19 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:19:29 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:19:39 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:19:49 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:19:59 [consumer] swipes=0 duplicates=0 notes=0 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=0 notes_travel=0 notes_failed=0 alerts_held=0
+20:20:00 [consumer] BOS: round prod-20261202T202000Z, 8 venue events
+20:20:06 [notes] note nt4bcee21c53 card C-611100: Miami 2036-07-09 to 2036-07-14 (0.7s)
+20:20:09 [consumer] swipes=372 duplicates=1 notes=1 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=1 notes_travel=1 notes_failed=0 alerts_held=0
+20:20:09 [notes] note nt00f438d307 card C-495311: New York 2036-06-04 to 2036-06-05 (0.6s)
+20:20:11 [notes] note nte634d83365 card C-621581: Phoenix 2036-06-03 to 2036-06-09 (0.7s)
+20:20:12 [notes] note nte8a54279c6 try 1 failed: TypeError: strptime() argument 1 must be str, not None
+20:20:14 [notes] note nte8a54279c6 try 2 failed: TypeError: strptime() argument 1 must be str, not None
+20:20:19 [consumer] swipes=781 duplicates=1 notes=4 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=3 notes_travel=3 notes_failed=1 alerts_held=0
+20:20:29 [consumer] swipes=1199 duplicates=3 notes=4 alerts_written=0 alerts_sent=0 alerts_failed=0 errors=0 written_by_pattern={} notes_read=3 notes_travel=3 notes_failed=1 alerts_held=0
+20:20:32 [consumer] ALERT merchant_burst M-04314 2036-06-04T00:35:42.686Z
+20:20:37 [notes] note nte9f5ed7e66 card C-258872: Boston 2036-06-02 to 2036-06-09 (0.5s)
+20:20:39 [consumer] swipes=1625 duplicates=6 notes=5 alerts_written=1 alerts_sent=1 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 1} notes_read=4 notes_travel=4 notes_failed=1 alerts_held=0
+20:20:49 [consumer] swipes=2061 duplicates=9 notes=5 alerts_written=1 alerts_sent=1 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 1} notes_read=4 notes_travel=4 notes_failed=1 alerts_held=0
+20:20:58 [detector] travel alert: card C-999441 801 km in 0.09 h, 2036-06-04T01:06:26.932Z -> 2036-06-04T01:11:40.827Z
+20:20:58 [consumer] ALERT impossible_travel C-999441 2036-06-04T01:11:40.827Z
+20:20:59 [consumer] swipes=2509 duplicates=11 notes=5 alerts_written=2 alerts_sent=2 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 1, 'impossible_travel': 1} notes_read=4 notes_travel=4 notes_failed=1 alerts_held=0
+20:21:01 [consumer] ALERT test_then_cashout C-630846 2036-06-04T00:46:20.338Z
+20:21:04 [detector] travel alert: card C-274379 2857 km in 0.33 h, 2036-06-04T01:01:23.585Z -> 2036-06-04T01:21:25.072Z
+20:21:04 [consumer] ALERT impossible_travel C-274379 2036-06-04T01:21:25.072Z
+20:21:05 [notes] note nt459de8d39d card C-870796: New York 2036-06-04 to 2036-06-10 (0.8s)
+20:21:09 [consumer] swipes=2964 duplicates=12 notes=7 alerts_written=4 alerts_sent=4 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 1, 'impossible_travel': 2, 'test_then_cashout': 1} notes_read=5 notes_travel=5 notes_failed=1 alerts_held=0
+20:21:09 [notes] note nt992e33df46 card C-639050: Phoenix 2036-06-04 to 2036-06-06 (0.7s)
+20:21:19 [consumer] swipes=3432 duplicates=13 notes=7 alerts_written=4 alerts_sent=4 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 1, 'impossible_travel': 2, 'test_then_cashout': 1} notes_read=6 notes_travel=6 notes_failed=1 alerts_held=0
+20:21:23 [notes] note nt87cb291231 card C-409739: London 2036-06-04 to 2036-06-05 (0.5s)
+20:21:25 [notes] note nt980b2ef489 card C-666038: Denver 2036-06-04 to 2036-06-06 (0.5s)
+20:21:25 [consumer] ALERT card_testing C-512307 2036-06-04T02:02:12.896Z
+20:21:29 [consumer] swipes=3907 duplicates=15 notes=9 alerts_written=5 alerts_sent=5 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 1, 'impossible_travel': 2, 'test_then_cashout': 1, 'card_testing': 1} notes_read=8 notes_travel=8 notes_failed=1 alerts_held=0
+20:21:30 [consumer] ALERT card_testing C-082051 2036-06-04T02:12:31.392Z
+20:21:33 [notes] note nt36fa49344f card C-669869: Miami 2036-06-04 to 2036-06-08 (0.6s)
+20:21:39 [consumer] swipes=4395 duplicates=16 notes=10 alerts_written=6 alerts_sent=6 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 1, 'impossible_travel': 2, 'test_then_cashout': 1, 'card_testing': 2} notes_read=9 notes_travel=9 notes_failed=1 alerts_held=0
+20:21:43 [detector] travel alert: card C-960644 1359 km in 0.20 h, 2036-06-04T02:34:59.375Z -> 2036-06-04T02:47:04.049Z
+20:21:43 [consumer] ALERT impossible_travel C-960644 2036-06-04T02:47:04.049Z
+20:21:49 [consumer] swipes=4893 duplicates=18 notes=10 alerts_written=7 alerts_sent=7 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 1, 'impossible_travel': 3, 'test_then_cashout': 1, 'card_testing': 2} notes_read=9 notes_travel=9 notes_failed=1 alerts_held=0
+20:21:57 [consumer] ALERT test_then_cashout C-203120 2036-06-04T02:53:49.477Z
+20:21:59 [consumer] swipes=5400 duplicates=23 notes=10 alerts_written=8 alerts_sent=8 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 1, 'impossible_travel': 3, 'test_then_cashout': 2, 'card_testing': 2} notes_read=9 notes_travel=9 notes_failed=1 alerts_held=0
+20:22:01 [notes] note ntfd4d0f7034 card C-595728: Mexico City 2036-06-04 to 2036-06-10 (0.5s)
+20:22:03 [notes] note nt02c1577ea9 card C-278175: Denver 2036-06-04 to 2036-06-08 (0.5s)
+20:22:08 [notes] note nte624106d18 card C-602634: Los Angeles 2036-06-04 to 2036-06-10 (0.6s)
+20:22:09 [consumer] swipes=5917 duplicates=26 notes=13 alerts_written=8 alerts_sent=8 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 1, 'impossible_travel': 3, 'test_then_cashout': 2, 'card_testing': 2} notes_read=12 notes_travel=12 notes_failed=1 alerts_held=0
+20:22:11 [notes] note nt8367ac8801 card C-703309: Boston 2036-06-04 to 2036-06-08 (0.7s)
+20:22:18 [notes] note nt35c1935a59 card C-230627: Los Angeles 2036-06-04 to 2036-06-08 (0.6s)
+20:22:19 [consumer] swipes=6444 duplicates=30 notes=16 alerts_written=8 alerts_sent=8 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 1, 'impossible_travel': 3, 'test_then_cashout': 2, 'card_testing': 2} notes_read=14 notes_travel=14 notes_failed=1 alerts_held=0
+20:22:19 [notes] note ntce4697ec27 card C-415274: Boston 2036-06-02 to 2036-06-09 (0.6s)
+20:22:25 [consumer] ALERT test_then_cashout C-032539 2036-06-04T03:57:59.110Z
+20:22:25 [notes] note nt0071b90c6a try 1 failed: TypeError: strptime() argument 1 must be str, not None
+20:22:27 [notes] note nt0071b90c6a try 2 failed: TypeError: strptime() argument 1 must be str, not None
+20:22:29 [consumer] swipes=6988 duplicates=31 notes=17 alerts_written=9 alerts_sent=9 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 1, 'impossible_travel': 3, 'test_then_cashout': 3, 'card_testing': 2} notes_read=15 notes_travel=15 notes_failed=2 alerts_held=0
+20:22:32 [notes] note ntdd856d984f card C-474283: Miami 2036-06-04 to 2036-06-06 (0.7s)
+20:22:36 [consumer] ALERT merchant_burst M-08685 2036-06-04T04:50:47.382Z
+20:22:38 [notes] note nt9825c1f87f card C-989421: Seattle 2036-06-02 to 2036-06-06 (0.5s)
+20:22:39 [consumer] swipes=7542 duplicates=34 notes=19 alerts_written=10 alerts_sent=10 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 2, 'impossible_travel': 3, 'test_then_cashout': 3, 'card_testing': 2} notes_read=17 notes_travel=17 notes_failed=2 alerts_held=0
+20:22:40 [notes] note nt0f295dd8e7 card C-478388: Mexico City 2036-06-25 to 2036-07-16 (0.5s)
+20:22:49 [consumer] ALERT merchant_burst M-10668 2036-06-04T05:08:49.890Z
+20:22:49 [consumer] swipes=8109 duplicates=36 notes=20 alerts_written=11 alerts_sent=11 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 3, 'impossible_travel': 3, 'test_then_cashout': 3, 'card_testing': 2} notes_read=18 notes_travel=18 notes_failed=2 alerts_held=0
+20:22:50 [consumer] ALERT card_testing C-694178 2036-06-04T05:01:16.416Z
+20:22:53 [notes] note ntf6408830bb card C-341102: Houston 2036-06-28 to 2036-07-02 (1.8s)
+20:22:54 [notes] note nt4566d8e46b card C-301225: Houston 2036-06-03 to 2036-06-09 (0.6s)
+20:22:57 [consumer] ALERT card_testing C-892505 2036-06-04T05:17:06.962Z
+20:22:59 [consumer] ALERT merchant_burst M-62854 2036-06-04T05:20:42.676Z
+20:22:59 [consumer] swipes=8686 duplicates=40 notes=22 alerts_written=14 alerts_sent=14 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 4, 'impossible_travel': 3, 'test_then_cashout': 3, 'card_testing': 4} notes_read=20 notes_travel=20 notes_failed=2 alerts_held=0
+20:23:05 [consumer] ALERT merchant_burst M-77341 2036-06-04T05:27:34.243Z
+20:23:09 [consumer] swipes=9280 duplicates=42 notes=22 alerts_written=15 alerts_sent=15 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 5, 'impossible_travel': 3, 'test_then_cashout': 3, 'card_testing': 4} notes_read=20 notes_travel=20 notes_failed=2 alerts_held=0
+20:23:14 [notes] note nt640ed1f542 card C-571520: Montreal 2036-06-04 to 2036-06-10 (1.0s)
+20:23:15 [notes] note nt8adef56123 card C-382864: New York 2036-06-04 to 2036-06-06 (0.5s)
+20:23:18 [consumer] ALERT test_then_cashout C-802230 2036-06-04T05:11:21.938Z
+20:23:19 [consumer] swipes=9887 duplicates=43 notes=24 alerts_written=16 alerts_sent=16 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 5, 'impossible_travel': 3, 'test_then_cashout': 4, 'card_testing': 4} notes_read=22 notes_travel=22 notes_failed=2 alerts_held=0
+20:23:19 [detector] travel alert: card C-056389 931 km in 0.10 h, 2036-06-04T05:37:52.687Z -> 2036-06-04T05:43:55.126Z
+20:23:19 [consumer] ALERT impossible_travel C-056389 2036-06-04T05:43:55.126Z
+20:23:20 [detector] travel alert: card C-444867 1382 km in 0.12 h, 2036-06-04T05:37:32.134Z -> 2036-06-04T05:44:53.131Z
+20:23:20 [consumer] ALERT impossible_travel C-444867 2036-06-04T05:44:53.131Z
+20:23:24 [notes] note nt5fd5147ee0 card C-840978: Boston 2036-06-02 to 2036-06-05 (0.8s)
+20:23:27 [consumer] ALERT test_then_cashout C-529395 2036-06-04T05:24:10.244Z
+20:23:29 [consumer] swipes=10506 duplicates=45 notes=25 alerts_written=19 alerts_sent=19 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 5, 'impossible_travel': 5, 'test_then_cashout': 5, 'card_testing': 4} notes_read=23 notes_travel=23 notes_failed=2 alerts_held=0
+20:23:39 [consumer] swipes=11138 duplicates=49 notes=25 alerts_written=19 alerts_sent=19 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 5, 'impossible_travel': 5, 'test_then_cashout': 5, 'card_testing': 4} notes_read=23 notes_travel=23 notes_failed=2 alerts_held=0
+20:23:44 [notes] note nt68dda62618 card C-237176: New York 2036-06-04 to 2036-06-10 (0.6s)
+20:23:49 [consumer] swipes=11785 duplicates=51 notes=26 alerts_written=19 alerts_sent=19 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 5, 'impossible_travel': 5, 'test_then_cashout': 5, 'card_testing': 4} notes_read=24 notes_travel=24 notes_failed=2 alerts_held=0
+20:23:56 [notes] note nt1bf3aa5e3c card C-795087: Mexico City 2036-06-04 to 2036-06-09 (0.6s)
+20:23:59 [consumer] swipes=12444 duplicates=56 notes=27 alerts_written=19 alerts_sent=19 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 5, 'impossible_travel': 5, 'test_then_cashout': 5, 'card_testing': 4} notes_read=25 notes_travel=25 notes_failed=2 alerts_held=0
+20:24:03 [consumer] ALERT merchant_burst M-80559 2036-06-04T06:19:51.572Z
+20:24:09 [consumer] swipes=13121 duplicates=58 notes=27 alerts_written=20 alerts_sent=20 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 5, 'test_then_cashout': 5, 'card_testing': 4} notes_read=25 notes_travel=25 notes_failed=2 alerts_held=0
+20:24:10 [notes] note nt59fd88e9c3 card C-304282: Denver 2036-06-03 to 2036-06-10 (0.5s)
+20:24:15 [notes] note ntd32948cfe6 card C-025860: Boston 2036-06-03 to 2036-06-09 (0.6s)
+20:24:15 [detector] travel alert: card C-421392 3070 km in 0.43 h, 2036-06-04T06:02:33.278Z -> 2036-06-04T06:28:31.265Z
+20:24:15 [consumer] ALERT impossible_travel C-421392 2036-06-04T06:28:31.265Z
+20:24:19 [consumer] swipes=13810 duplicates=61 notes=29 alerts_written=21 alerts_sent=21 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 6, 'test_then_cashout': 5, 'card_testing': 4} notes_read=27 notes_travel=27 notes_failed=2 alerts_held=0
+20:24:29 [consumer] swipes=14517 duplicates=63 notes=29 alerts_written=21 alerts_sent=21 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 6, 'test_then_cashout': 5, 'card_testing': 4} notes_read=27 notes_travel=27 notes_failed=2 alerts_held=0
+20:24:39 [consumer] swipes=15238 duplicates=68 notes=29 alerts_written=21 alerts_sent=21 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 6, 'test_then_cashout': 5, 'card_testing': 4} notes_read=27 notes_travel=27 notes_failed=2 alerts_held=0
+20:24:40 [consumer] ALERT test_then_cashout C-268726 2036-06-04T06:15:26.965Z
+20:24:44 [consumer] ALERT test_then_cashout C-977988 2036-06-04T06:18:56.798Z
+20:24:46 [detector] travel alert: card C-514072 3051 km in 0.26 h, 2036-06-04T06:34:57.082Z -> 2036-06-04T06:50:33.179Z
+20:24:46 [consumer] ALERT impossible_travel C-514072 2036-06-04T06:50:33.179Z
+20:24:49 [consumer] ALERT card_testing C-731866 2036-06-04T06:52:22.173Z
+20:24:49 [consumer] swipes=15976 duplicates=72 notes=29 alerts_written=25 alerts_sent=25 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 7, 'test_then_cashout': 7, 'card_testing': 5} notes_read=27 notes_travel=27 notes_failed=2 alerts_held=0
+20:24:52 [detector] travel alert: card C-811471 795 km in 0.18 h, 2036-06-04T06:44:06.599Z -> 2036-06-04T06:54:56.371Z
+20:24:52 [consumer] ALERT impossible_travel C-811471 2036-06-04T06:54:56.371Z
+20:24:53 [notes] note ntaa47c3a141 card C-371809: Boston 2036-06-03 to 2036-06-06 (0.7s)
+20:24:54 [consumer] ALERT card_testing C-695196 2036-06-04T06:56:14.948Z
+20:24:58 [notes] note nt3ee9b27e4c card C-342345: Phoenix 2036-06-02 to 2036-06-10 (4.6s)
+20:24:59 [consumer] swipes=16730 duplicates=73 notes=31 alerts_written=27 alerts_sent=27 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 8, 'test_then_cashout': 7, 'card_testing': 6} notes_read=29 notes_travel=29 notes_failed=2 alerts_held=0
+20:25:09 [detector] travel alert: card C-311860 3684 km in 0.47 h, 2036-06-04T06:35:59.884Z -> 2036-06-04T07:04:23.841Z
+20:25:09 [consumer] ALERT impossible_travel C-311860 2036-06-04T07:04:23.841Z
+20:25:09 [consumer] swipes=17500 duplicates=77 notes=31 alerts_written=28 alerts_sent=28 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 9, 'test_then_cashout': 7, 'card_testing': 6} notes_read=29 notes_travel=29 notes_failed=2 alerts_held=0
+20:25:19 [consumer] swipes=18286 duplicates=82 notes=31 alerts_written=28 alerts_sent=28 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 9, 'test_then_cashout': 7, 'card_testing': 6} notes_read=29 notes_travel=29 notes_failed=2 alerts_held=0
+20:25:26 [consumer] ALERT card_testing C-337302 2036-06-04T07:12:32.728Z
+20:25:27 [notes] note nt7e7196a7c9 card C-375294: Miami 2036-06-20 to 2036-06-24 (0.6s)
+20:25:29 [consumer] swipes=19088 duplicates=88 notes=32 alerts_written=29 alerts_sent=29 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 9, 'test_then_cashout': 7, 'card_testing': 7} notes_read=30 notes_travel=30 notes_failed=2 alerts_held=0
+20:25:30 [consumer] ALERT test_then_cashout C-148459 2036-06-04T06:44:19.436Z
+20:25:34 [notes] note nt389a7b15ad card C-245538: Houston 2036-06-04 to 2036-06-08 (0.7s)
+20:25:39 [consumer] swipes=19911 duplicates=91 notes=33 alerts_written=30 alerts_sent=30 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 9, 'test_then_cashout': 8, 'card_testing': 7} notes_read=31 notes_travel=31 notes_failed=2 alerts_held=0
+20:25:48 [detector] travel alert: card C-174587 3051 km in 0.53 h, 2036-06-04T06:51:52.137Z -> 2036-06-04T07:23:56.196Z
+20:25:48 [consumer] ALERT impossible_travel C-174587 2036-06-04T07:23:56.196Z
+20:25:49 [consumer] swipes=20749 duplicates=98 notes=33 alerts_written=31 alerts_sent=31 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 10, 'test_then_cashout': 8, 'card_testing': 7} notes_read=31 notes_travel=31 notes_failed=2 alerts_held=0
+20:25:51 [consumer] ALERT card_testing C-965447 2036-06-04T07:25:52.477Z
+20:25:56 [consumer] ALERT card_testing C-078731 2036-06-04T07:28:36.456Z
+20:25:56 [consumer] ALERT test_then_cashout C-217540 2036-06-04T06:58:09.086Z
+20:25:59 [consumer] swipes=21608 duplicates=102 notes=33 alerts_written=34 alerts_sent=34 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 10, 'test_then_cashout': 9, 'card_testing': 9} notes_read=31 notes_travel=31 notes_failed=2 alerts_held=0
+20:26:06 [consumer] ALERT test_then_cashout C-216599 2036-06-04T07:03:04.669Z
+20:26:08 [consumer] ALERT test_then_cashout C-847328 2036-06-04T07:03:59.774Z
+20:26:09 [detector] travel alert: card C-621532 776 km in 0.08 h, 2036-06-04T07:24:18.208Z -> 2036-06-04T07:29:17.941Z
+20:26:09 [consumer] ALERT impossible_travel C-621532 2036-06-04T07:29:17.941Z
+20:26:09 [consumer] swipes=22488 duplicates=104 notes=33 alerts_written=37 alerts_sent=37 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 11, 'test_then_cashout': 11, 'card_testing': 9} notes_read=31 notes_travel=31 notes_failed=2 alerts_held=0
+20:26:18 [detector] travel alert: card C-478388 1819 km in 0.21 h, 2036-06-04T07:27:58.940Z -> 2036-06-04T07:40:24.719Z
+20:26:18 [consumer] ALERT impossible_travel C-478388 2036-06-04T07:40:24.719Z
+20:26:19 [consumer] swipes=23386 duplicates=107 notes=34 alerts_written=38 alerts_sent=38 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 6, 'impossible_travel': 12, 'test_then_cashout': 11, 'card_testing': 9} notes_read=31 notes_travel=31 notes_failed=2 alerts_held=0
+20:26:19 [consumer] ALERT merchant_burst M-08239 2036-06-04T07:40:40.129Z
+20:26:19 [notes] note nt22a57e1bfd card C-863971: Miami 2036-06-04 to 2036-06-05 (0.7s)
+20:26:20 [consumer] ALERT merchant_burst M-14765 2036-06-04T07:41:04.657Z
+20:26:24 [detector] travel alert: card C-678211 2301 km in 0.36 h, 2036-06-04T07:21:52.312Z -> 2036-06-04T07:43:36.395Z
+20:26:24 [consumer] ALERT impossible_travel C-678211 2036-06-04T07:43:36.395Z
+20:26:29 [consumer] swipes=24303 duplicates=112 notes=34 alerts_written=41 alerts_sent=41 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 8, 'impossible_travel': 13, 'test_then_cashout': 11, 'card_testing': 9} notes_read=32 notes_travel=32 notes_failed=2 alerts_held=0
+20:26:29 [detector] travel alert: card C-834800 2879 km in 0.43 h, 2036-06-04T07:20:26.407Z -> 2036-06-04T07:46:16.336Z
+20:26:29 [consumer] ALERT impossible_travel C-834800 2036-06-04T07:46:16.336Z
+20:26:34 [notes] note ntc97b937a03 card C-426048: Chicago 2036-06-04 to 2036-06-08 (0.7s)
+20:26:39 [consumer] swipes=25243 duplicates=113 notes=35 alerts_written=42 alerts_sent=42 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 8, 'impossible_travel': 14, 'test_then_cashout': 11, 'card_testing': 9} notes_read=33 notes_travel=33 notes_failed=2 alerts_held=0
+20:26:49 [consumer] swipes=26201 duplicates=118 notes=35 alerts_written=42 alerts_sent=42 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 8, 'impossible_travel': 14, 'test_then_cashout': 11, 'card_testing': 9} notes_read=33 notes_travel=33 notes_failed=2 alerts_held=0
+20:26:59 [consumer] ALERT test_then_cashout C-407386 2036-06-04T07:32:55.771Z
+20:26:59 [consumer] swipes=27173 duplicates=127 notes=36 alerts_written=43 alerts_sent=43 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 8, 'impossible_travel': 14, 'test_then_cashout': 12, 'card_testing': 9} notes_read=34 notes_travel=33 notes_failed=2 alerts_held=0
+20:27:03 [consumer] ALERT test_then_cashout C-708711 2036-06-04T07:34:38.994Z
+20:27:05 [detector] travel alert: card C-333811 1793 km in 0.29 h, 2036-06-04T07:46:30.570Z -> 2036-06-04T08:03:52.688Z
+20:27:05 [consumer] ALERT impossible_travel C-333811 2036-06-04T08:03:52.688Z
+20:27:06 [consumer] ALERT merchant_burst M-52619 2036-06-04T08:06:59.209Z
+20:27:08 [consumer] ALERT card_testing C-656610 2036-06-04T08:07:43.852Z
+20:27:09 [consumer] swipes=28175 duplicates=132 notes=37 alerts_written=47 alerts_sent=47 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 9, 'impossible_travel': 15, 'test_then_cashout': 13, 'card_testing': 10} notes_read=35 notes_travel=33 notes_failed=2 alerts_held=0
+20:27:11 [notes] note nta52bcdc17e card C-204733: Chicago 2036-06-04 to 2036-06-10 (1.1s)
+20:27:14 [consumer] ALERT card_testing C-190703 2036-06-04T08:10:49.580Z
+20:27:14 [detector] travel alert: card C-480911 6049 km in 0.61 h, 2036-06-04T07:31:54.998Z -> 2036-06-04T08:08:17.930Z
+20:27:14 [consumer] ALERT impossible_travel C-480911 2036-06-04T08:08:17.930Z
+20:27:16 [notes] note ntdb121fcd8d card C-728627: Denver 2036-06-04 to 2036-06-06 (0.6s)
+20:27:19 [consumer] ALERT merchant_burst M-46661 2036-06-04T08:13:29.208Z
+20:27:19 [consumer] swipes=29194 duplicates=139 notes=39 alerts_written=50 alerts_sent=50 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 10, 'impossible_travel': 16, 'test_then_cashout': 13, 'card_testing': 11} notes_read=37 notes_travel=35 notes_failed=2 alerts_held=0
+20:27:20 [consumer] ALERT test_then_cashout C-627880 2036-06-04T07:44:11.864Z
+20:27:21 [consumer] ALERT merchant_burst M-64417 2036-06-04T08:14:40.560Z
+20:27:22 [consumer] ALERT test_then_cashout C-335436 2036-06-04T07:44:41.463Z
+20:27:23 [consumer] ALERT merchant_burst M-07216 2036-06-04T08:15:32.300Z
+20:27:26 [consumer] ALERT test_then_cashout C-340038 2036-06-04T07:47:06.597Z
+20:27:28 [notes] note ntfe1f16cacb card C-874458: Montreal 2036-06-04 to 2036-06-10 (0.6s)
+20:27:29 [consumer] swipes=30238 duplicates=144 notes=40 alerts_written=55 alerts_sent=55 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 12, 'impossible_travel': 16, 'test_then_cashout': 16, 'card_testing': 11} notes_read=38 notes_travel=36 notes_failed=2 alerts_held=0
+20:27:34 [consumer] ALERT card_testing C-601876 2036-06-04T08:21:48.034Z
+20:27:36 [notes] note nt945312c521 card C-908019: New York 2036-06-03 to 2036-06-09 (0.6s)
+20:27:37 [consumer] ALERT merchant_burst M-35852 2036-06-04T08:23:25.475Z
+20:27:39 [consumer] swipes=31302 duplicates=152 notes=41 alerts_written=57 alerts_sent=57 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 13, 'impossible_travel': 16, 'test_then_cashout': 16, 'card_testing': 12} notes_read=39 notes_travel=37 notes_failed=2 alerts_held=0
+20:27:43 [consumer] ALERT test_then_cashout C-566505 2036-06-04T07:56:19.319Z
+20:27:49 [consumer] swipes=32391 duplicates=161 notes=41 alerts_written=58 alerts_sent=58 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 13, 'impossible_travel': 16, 'test_then_cashout': 17, 'card_testing': 12} notes_read=39 notes_travel=37 notes_failed=2 alerts_held=0
+20:27:49 [detector] travel alert: card C-484102 885 km in 0.17 h, 2036-06-04T08:20:05.286Z -> 2036-06-04T08:30:25.229Z
+20:27:49 [consumer] ALERT impossible_travel C-484102 2036-06-04T08:30:25.229Z
+20:27:53 [consumer] ALERT test_then_cashout C-231320 2036-06-04T08:02:14.882Z
+20:27:57 [consumer] ALERT card_testing C-503445 2036-06-04T08:35:06.065Z
+20:27:59 [consumer] swipes=33506 duplicates=166 notes=41 alerts_written=61 alerts_sent=61 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 13, 'impossible_travel': 17, 'test_then_cashout': 18, 'card_testing': 13} notes_read=39 notes_travel=37 notes_failed=2 alerts_held=0
+20:28:03 [consumer] ALERT test_then_cashout C-593778 2036-06-04T08:08:02.599Z
+20:28:09 [consumer] swipes=34644 duplicates=175 notes=41 alerts_written=62 alerts_sent=62 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 13, 'impossible_travel': 17, 'test_then_cashout': 19, 'card_testing': 13} notes_read=39 notes_travel=37 notes_failed=2 alerts_held=0
+20:28:09 [consumer] ALERT merchant_burst M-49871 2036-06-04T08:42:11.098Z
+20:28:12 [detector] travel alert: card C-158667 498 km in 0.14 h, 2036-06-04T08:35:23.608Z -> 2036-06-04T08:43:39.246Z
+20:28:12 [consumer] ALERT impossible_travel C-158667 2036-06-04T08:43:39.246Z
+20:28:15 [consumer] ALERT card_testing C-075485 2036-06-04T08:34:08.837Z
+20:28:16 [notes] note ntd1449a5071 card C-520392: London 2036-06-04 to 2036-06-08 (0.6s)
+20:28:19 [consumer] swipes=35811 duplicates=177 notes=42 alerts_written=65 alerts_sent=65 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 14, 'impossible_travel': 18, 'test_then_cashout': 19, 'card_testing': 14} notes_read=40 notes_travel=38 notes_failed=2 alerts_held=0
+20:28:19 [detector] travel alert: card C-375294 874 km in 0.08 h, 2036-06-04T08:43:42.924Z -> 2036-06-04T08:48:20.228Z
+20:28:19 [consumer] ALERT impossible_travel C-375294 2036-06-04T08:48:20.228Z
+20:28:22 [detector] travel alert: card C-803131 1370 km in 0.14 h, 2036-06-04T08:35:38.046Z -> 2036-06-04T08:44:12.485Z
+20:28:22 [consumer] ALERT impossible_travel C-803131 2036-06-04T08:44:12.485Z
+20:28:23 [notes] note nt54e1c46702 card C-778204: Houston 2036-06-04 to 2036-06-06 (0.5s)
+20:28:29 [consumer] swipes=37008 duplicates=179 notes=43 alerts_written=67 alerts_sent=67 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 14, 'impossible_travel': 20, 'test_then_cashout': 19, 'card_testing': 14} notes_read=41 notes_travel=39 notes_failed=2 alerts_held=0
+20:28:29 [consumer] ALERT test_then_cashout C-103797 2036-06-04T08:24:18.862Z
+20:28:31 [notes] note nt0218ab17b0 card C-844696: Houston 2036-07-09 to 2036-08-01 (0.9s)
+20:28:34 [consumer] ALERT card_testing C-949911 2036-06-04T08:57:55.734Z
+20:28:36 [consumer] ALERT merchant_burst M-11727 2036-06-04T08:58:38.184Z
+20:28:39 [consumer] swipes=38225 duplicates=185 notes=44 alerts_written=70 alerts_sent=70 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 15, 'impossible_travel': 20, 'test_then_cashout': 20, 'card_testing': 15} notes_read=42 notes_travel=40 notes_failed=2 alerts_held=0
+20:28:42 [detector] travel alert: card C-002249 3564 km in 0.61 h, 2036-06-04T08:18:18.569Z -> 2036-06-04T08:55:01.420Z
+20:28:42 [consumer] ALERT impossible_travel C-002249 2036-06-04T08:55:01.420Z
+20:28:42 [detector] travel alert: card C-611100 1371 km in 0.14 h, 2036-06-04T08:54:42.227Z -> 2036-06-04T09:02:52.259Z
+20:28:42 [consumer] ALERT impossible_travel C-611100 2036-06-04T09:02:52.259Z
+20:28:42 [notes] note nt92103937cc card C-501951: New York 2036-06-04 to 2036-06-07 (0.5s)
+20:28:49 [consumer] swipes=39470 duplicates=189 notes=45 alerts_written=72 alerts_sent=72 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 15, 'impossible_travel': 22, 'test_then_cashout': 20, 'card_testing': 15} notes_read=43 notes_travel=41 notes_failed=2 alerts_held=0
+20:28:50 [notes] note nt1e92c836bd card C-495175: Miami 2036-06-04 to 2036-06-07 (0.7s)
+20:28:51 [consumer] ALERT card_testing C-715948 2036-06-04T09:09:46.760Z
+20:28:53 [consumer] ALERT test_then_cashout C-760092 2036-06-04T08:40:37.801Z
+20:28:53 [consumer] ALERT card_testing C-678716 2036-06-04T09:11:26.480Z
+20:28:55 [consumer] ALERT test_then_cashout C-725123 2036-06-04T08:41:56.733Z
+20:28:57 [notes] note nte5b822ccff card C-684810: Phoenix 2036-06-02 to 2036-06-05 (0.8s)
+20:28:59 [consumer] swipes=40741 duplicates=196 notes=47 alerts_written=76 alerts_sent=76 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 15, 'impossible_travel': 22, 'test_then_cashout': 22, 'card_testing': 17} notes_read=45 notes_travel=43 notes_failed=2 alerts_held=0
+20:29:04 [consumer] ALERT merchant_burst M-61448 2036-06-04T09:18:57.200Z
+20:29:05 [consumer] ALERT card_testing C-201393 2036-06-04T09:19:30.854Z
+20:29:06 [consumer] ALERT merchant_burst M-94223 2036-06-04T09:20:10.148Z
+20:29:07 [consumer] ALERT test_then_cashout C-962059 2036-06-04T08:49:57.807Z
+20:29:09 [consumer] swipes=42038 duplicates=204 notes=47 alerts_written=80 alerts_sent=80 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 17, 'impossible_travel': 22, 'test_then_cashout': 23, 'card_testing': 18} notes_read=45 notes_travel=43 notes_failed=2 alerts_held=0
+20:29:10 [consumer] ALERT test_then_cashout C-855492 2036-06-04T08:52:47.691Z
+20:29:11 [consumer] ALERT test_then_cashout C-331481 2036-06-04T08:53:29.500Z
+20:29:14 [consumer] ALERT test_then_cashout C-232409 2036-06-04T08:55:28.280Z
+20:29:19 [consumer] swipes=43366 duplicates=210 notes=47 alerts_written=83 alerts_sent=83 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 17, 'impossible_travel': 22, 'test_then_cashout': 26, 'card_testing': 18} notes_read=45 notes_travel=43 notes_failed=2 alerts_held=0
+20:29:24 [consumer] ALERT card_testing C-141100 2036-06-04T09:32:20.884Z
+20:29:28 [consumer] ALERT merchant_burst M-03161 2036-06-04T09:37:00.005Z
+20:29:28 [consumer] ALERT test_then_cashout C-549384 2036-06-04T09:06:59.154Z
+20:29:29 [consumer] swipes=44725 duplicates=218 notes=47 alerts_written=86 alerts_sent=86 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 18, 'impossible_travel': 22, 'test_then_cashout': 27, 'card_testing': 19} notes_read=45 notes_travel=43 notes_failed=2 alerts_held=0
+20:29:37 [consumer] ALERT merchant_burst M-49214 2036-06-04T09:43:38.679Z
+20:29:37 [consumer] ALERT merchant_burst M-53214 2036-06-04T09:43:51.110Z
+20:29:38 [consumer] ALERT merchant_burst M-90185 2036-06-04T09:44:44.359Z
+20:29:39 [consumer] swipes=46116 duplicates=222 notes=47 alerts_written=89 alerts_sent=89 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 21, 'impossible_travel': 22, 'test_then_cashout': 27, 'card_testing': 19} notes_read=45 notes_travel=43 notes_failed=2 alerts_held=0
+20:29:40 [detector] travel alert: card C-480684 2872 km in 0.75 h, 2036-06-04T09:01:00.377Z -> 2036-06-04T09:46:00.377Z
+20:29:40 [consumer] ALERT impossible_travel C-480684 2036-06-04T09:46:00.377Z
+20:29:40 [detector] travel alert: card C-859083 1387 km in 0.23 h, 2036-06-04T09:32:56.182Z -> 2036-06-04T09:46:30.130Z
+20:29:40 [consumer] ALERT impossible_travel C-859083 2036-06-04T09:46:30.130Z
+20:29:41 [notes] note nt0d1785b49b card C-180268: Montreal 2036-06-02 to 2036-06-08 (0.6s)
+20:29:49 [notes] note nt81a365e33c card C-582889: Phoenix 2036-06-04 to 2036-06-08 (0.5s)
+20:29:49 [consumer] swipes=47534 duplicates=227 notes=50 alerts_written=91 alerts_sent=91 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 21, 'impossible_travel': 24, 'test_then_cashout': 27, 'card_testing': 19} notes_read=48 notes_travel=45 notes_failed=2 alerts_held=0
+20:29:50 [consumer] ALERT merchant_burst M-27909 2036-06-04T09:54:06.683Z
+20:29:53 [consumer] ALERT test_then_cashout C-699681 2036-06-04T09:25:18.042Z
+20:29:55 [notes] note nt8f13adf7c3 card C-583424: Phoenix 2036-06-04 to 2036-06-10 (0.5s)
+20:29:56 [detector] travel alert: card C-869632 3666 km in 0.47 h, 2036-06-04T09:27:37.357Z -> 2036-06-04T09:55:41.030Z
+20:29:56 [consumer] ALERT impossible_travel C-869632 2036-06-04T09:55:41.030Z
+20:29:57 [consumer] ALERT merchant_burst M-58182 2036-06-04T09:59:29.892Z
+20:29:59 [consumer] swipes=48981 duplicates=236 notes=51 alerts_written=95 alerts_sent=95 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 23, 'impossible_travel': 25, 'test_then_cashout': 28, 'card_testing': 19} notes_read=49 notes_travel=46 notes_failed=2 alerts_held=0
+20:30:02 [consumer] ALERT card_testing C-141522 2036-06-04T10:02:22.287Z
+20:30:03 [detector] travel alert: card C-865255 777 km in 0.18 h, 2036-06-04T09:52:32.854Z -> 2036-06-04T10:03:37.260Z
+20:30:03 [consumer] ALERT impossible_travel C-865255 2036-06-04T10:03:37.260Z
+20:30:06 [consumer] ALERT test_then_cashout C-012961 2036-06-04T09:36:53.895Z
+20:30:06 [notes] note nt055de5fb6e card C-590023: Los Angeles 2036-06-04 to 2036-06-06 (0.6s)
+20:30:07 [consumer] ALERT test_then_cashout C-507643 2036-06-04T09:37:45.758Z
+20:30:08 [notes] note nt0c22e9dff2 card C-198899: Mexico City 2036-06-04 to 2036-06-10 (0.6s)
+20:30:09 [consumer] swipes=50456 duplicates=247 notes=53 alerts_written=99 alerts_sent=99 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 23, 'impossible_travel': 26, 'test_then_cashout': 30, 'card_testing': 20} notes_read=51 notes_travel=48 notes_failed=2 alerts_held=0
+20:30:18 [consumer] ALERT merchant_burst M-45666 2036-06-04T10:17:55.514Z
+20:30:19 [consumer] swipes=51973 duplicates=253 notes=53 alerts_written=100 alerts_sent=100 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 24, 'impossible_travel': 26, 'test_then_cashout': 30, 'card_testing': 20} notes_read=51 notes_travel=48 notes_failed=2 alerts_held=0
+20:30:22 [consumer] ALERT merchant_burst M-36897 2036-06-04T10:21:20.155Z
+20:30:26 [consumer] ALERT test_then_cashout C-335760 2036-06-04T09:55:01.923Z
+20:30:28 [notes] note nta4b8848e26 card C-261939: Denver 2036-06-04 to 2036-06-10 (0.6s)
+20:30:29 [consumer] swipes=53521 duplicates=259 notes=54 alerts_written=102 alerts_sent=102 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 25, 'impossible_travel': 26, 'test_then_cashout': 31, 'card_testing': 20} notes_read=52 notes_travel=49 notes_failed=2 alerts_held=0
+20:30:31 [detector] travel alert: card C-605132 921 km in 0.20 h, 2036-06-04T10:18:23.939Z -> 2036-06-04T10:30:15.150Z
+20:30:31 [consumer] ALERT impossible_travel C-605132 2036-06-04T10:30:15.150Z
+20:30:34 [consumer] ALERT test_then_cashout C-827426 2036-06-04T10:02:38.171Z
+20:30:39 [consumer] swipes=55101 duplicates=270 notes=54 alerts_written=104 alerts_sent=104 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 25, 'impossible_travel': 27, 'test_then_cashout': 32, 'card_testing': 20} notes_read=52 notes_travel=49 notes_failed=2 alerts_held=0
+20:30:41 [consumer] ALERT card_testing C-354972 2036-06-04T10:39:53.020Z
+20:30:42 [notes] note nt0172e36007 card C-364080: Chicago 2036-06-03 to 2036-06-09 (2.3s)
+20:30:49 [consumer] swipes=56720 duplicates=274 notes=55 alerts_written=105 alerts_sent=105 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 25, 'impossible_travel': 27, 'test_then_cashout': 32, 'card_testing': 21} notes_read=53 notes_travel=50 notes_failed=2 alerts_held=0
+20:30:49 [consumer] ALERT card_testing C-887018 2036-06-04T10:41:42.821Z
+20:30:53 [notes] note ntce5f9b9f55 card C-439631: Chicago 2036-06-03 to 2036-06-09 (0.5s)
+20:30:55 [consumer] ALERT card_testing C-354350 2036-06-04T10:52:43.007Z
+20:30:56 [notes] note nte9cd04d0f1 card C-912216: Miami 2036-06-04 to 2036-06-10 (0.5s)
+20:30:57 [consumer] ALERT card_testing C-547437 2036-06-04T10:54:37.894Z
+20:30:59 [consumer] swipes=58368 duplicates=284 notes=57 alerts_written=108 alerts_sent=108 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 25, 'impossible_travel': 27, 'test_then_cashout': 32, 'card_testing': 24} notes_read=55 notes_travel=52 notes_failed=2 alerts_held=0
+20:31:01 [consumer] ALERT merchant_burst M-93532 2036-06-04T10:58:22.174Z
+20:31:04 [consumer] ALERT merchant_burst M-80492 2036-06-04T11:01:23.290Z
+20:31:07 [consumer] ALERT merchant_burst M-03462 2036-06-04T11:04:08.442Z
+20:31:09 [consumer] swipes=60055 duplicates=295 notes=57 alerts_written=111 alerts_sent=111 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 28, 'impossible_travel': 27, 'test_then_cashout': 32, 'card_testing': 24} notes_read=55 notes_travel=52 notes_failed=2 alerts_held=0
+20:31:10 [consumer] ALERT merchant_burst M-91080 2036-06-04T11:06:14.355Z
+20:31:13 [consumer] ALERT merchant_burst M-80399 2036-06-04T11:09:13.885Z
+20:31:15 [consumer] ALERT merchant_burst M-07387 2036-06-04T11:10:36.368Z
+20:31:16 [notes] note nt08f041608c card C-990034: Los Angeles 2036-06-03 to 2036-06-08 (0.6s)
+20:31:19 [consumer] swipes=61778 duplicates=305 notes=60 alerts_written=114 alerts_sent=114 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 31, 'impossible_travel': 27, 'test_then_cashout': 32, 'card_testing': 24} notes_read=58 notes_travel=53 notes_failed=2 alerts_held=0
+20:31:23 [notes] note ntf553f2208a card C-824962: London 2036-06-04 to 2036-06-07 (0.6s)
+20:31:24 [consumer] ALERT test_then_cashout C-304430 2036-06-04T10:48:21.846Z
+20:31:24 [consumer] ALERT card_testing C-482807 2036-06-04T11:19:26.346Z
+20:31:27 [consumer] ALERT merchant_burst M-52645 2036-06-04T11:21:43.867Z
+20:31:29 [consumer] ALERT card_testing C-119631 2036-06-04T11:23:33.694Z
+20:31:29 [consumer] swipes=63541 duplicates=314 notes=61 alerts_written=118 alerts_sent=118 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 32, 'impossible_travel': 27, 'test_then_cashout': 33, 'card_testing': 26} notes_read=59 notes_travel=54 notes_failed=2 alerts_held=0
+20:31:29 [detector] travel alert: card C-341102 1809 km in 0.16 h, 2036-06-04T11:14:13.294Z -> 2036-06-04T11:23:54.622Z
+20:31:29 [consumer] ALERT impossible_travel C-341102 2036-06-04T11:23:54.622Z
+20:31:33 [consumer] ALERT card_testing C-355443 2036-06-04T11:27:20.684Z
+20:31:34 [consumer] ALERT card_testing C-585441 2036-06-04T11:28:31.605Z
+20:31:34 [consumer] ALERT merchant_burst M-73191 2036-06-04T11:28:46.341Z
+20:31:35 [consumer] ALERT test_then_cashout C-850855 2036-06-04T10:59:10.457Z
+20:31:35 [notes] note nt85c01f7f88 card C-426386: Montreal 2036-07-14 to 2036-07-17 (0.5s)
+20:31:39 [notes] note nte867230bc2 card C-766236: London 2036-06-04 to 2036-06-07 (0.8s)
+20:31:39 [consumer] swipes=65338 duplicates=325 notes=64 alerts_written=123 alerts_sent=123 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 33, 'impossible_travel': 28, 'test_then_cashout': 34, 'card_testing': 28} notes_read=61 notes_travel=56 notes_failed=2 alerts_held=0
+20:31:40 [notes] note ntc06cfc7677 card C-965599: Phoenix 2036-07-15 to 2036-07-18 (0.6s)
+20:31:41 [detector] travel alert: card C-057224 6059 km in 0.75 h, 2036-06-04T10:49:38.831Z -> 2036-06-04T11:34:38.831Z
+20:31:41 [consumer] ALERT impossible_travel C-057224 2036-06-04T11:34:38.831Z
+20:31:46 [consumer] ALERT test_then_cashout C-542636 2036-06-04T11:09:11.513Z
+20:31:46 [consumer] ALERT merchant_burst M-73717 2036-06-04T11:40:00.120Z
+20:31:46 [detector] travel alert: card C-519923 1386 km in 0.28 h, 2036-06-04T11:11:45.914Z -> 2036-06-04T11:28:47.886Z
+20:31:46 [consumer] ALERT impossible_travel C-519923 2036-06-04T11:28:47.886Z
+20:31:48 [notes] note ntb676a27b6e try 1 failed: TypeError: strptime() argument 1 must be str, not None
+20:31:49 [consumer] ALERT card_testing C-855679 2036-06-04T11:42:24.411Z
+20:31:49 [consumer] swipes=67176 duplicates=338 notes=65 alerts_written=128 alerts_sent=128 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 34, 'impossible_travel': 30, 'test_then_cashout': 35, 'card_testing': 29} notes_read=62 notes_travel=57 notes_failed=2 alerts_held=0
+20:31:49 [notes] note ntb676a27b6e try 2 failed: TypeError: strptime() argument 1 must be str, not None
+20:31:51 [notes] note ntcb3e702930 card C-868913: Los Angeles 2036-06-04 to 2036-06-08 (0.7s)
+20:31:52 [consumer] ALERT test_then_cashout C-599481 2036-06-04T11:14:58.240Z
+20:31:52 [consumer] ALERT merchant_burst M-61906 2036-06-04T11:45:33.277Z
+20:31:55 [consumer] ALERT card_testing C-770313 2036-06-04T11:48:19.663Z
+20:31:58 [consumer] ALERT merchant_burst M-10926 2036-06-04T11:51:27.202Z
+20:31:58 [consumer] ALERT merchant_burst M-66267 2036-06-04T11:51:38.433Z
+20:31:59 [consumer] swipes=69063 duplicates=343 notes=66 alerts_written=133 alerts_sent=133 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 37, 'impossible_travel': 30, 'test_then_cashout': 36, 'card_testing': 30} notes_read=63 notes_travel=58 notes_failed=3 alerts_held=0
+20:32:00 [consumer] ALERT card_testing C-767568 2036-06-04T11:53:26.527Z
+20:32:03 [notes] note nt483740fbc2 card C-741803: Chicago 2036-06-18 to 2036-06-24 (0.6s)
+20:32:09 [consumer] swipes=70986 duplicates=353 notes=67 alerts_written=134 alerts_sent=134 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 37, 'impossible_travel': 30, 'test_then_cashout': 36, 'card_testing': 31} notes_read=64 notes_travel=59 notes_failed=3 alerts_held=0
+20:32:11 [consumer] ALERT card_testing C-521779 2036-06-04T12:03:32.013Z
+20:32:13 [detector] travel alert: card C-788842 6062 km in 0.75 h, 2036-06-04T11:20:17.210Z -> 2036-06-04T12:05:17.210Z
+20:32:13 [consumer] ALERT impossible_travel C-788842 2036-06-04T12:05:17.210Z
+20:32:15 [consumer] ALERT merchant_burst M-82648 2036-06-04T12:07:15.126Z
+20:32:16 [detector] travel alert: card C-330005 3569 km in 0.75 h, 2036-06-04T11:22:57.815Z -> 2036-06-04T12:07:57.815Z
+20:32:16 [consumer] ALERT impossible_travel C-330005 2036-06-04T12:07:57.815Z
+20:32:16 [consumer] ALERT test_then_cashout C-566003 2036-06-04T11:38:21.705Z
+20:32:16 [consumer] ALERT test_then_cashout C-129517 2036-06-04T11:38:32.232Z
+20:32:18 [consumer] ALERT card_testing C-248792 2036-06-04T12:09:31.688Z
+20:32:19 [consumer] swipes=72952 duplicates=364 notes=67 alerts_written=141 alerts_sent=141 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 38, 'impossible_travel': 32, 'test_then_cashout': 38, 'card_testing': 33} notes_read=64 notes_travel=59 notes_failed=3 alerts_held=0
+20:32:20 [consumer] ALERT test_then_cashout C-064453 2036-06-04T11:41:39.940Z
+20:32:24 [consumer] ALERT merchant_burst M-21970 2036-06-04T12:15:40.064Z
+20:32:29 [consumer] swipes=74962 duplicates=376 notes=67 alerts_written=143 alerts_sent=143 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 39, 'impossible_travel': 32, 'test_then_cashout': 39, 'card_testing': 33} notes_read=64 notes_travel=59 notes_failed=3 alerts_held=0
+20:32:31 [consumer] ALERT test_then_cashout C-419156 2036-06-04T11:51:00.015Z
+20:32:33 [notes] note nt4e9b50691f card C-528248: Miami 2036-06-04 to 2036-06-05 (0.9s)
+20:32:34 [consumer] ALERT card_testing C-852661 2036-06-04T12:24:40.611Z
+20:32:39 [consumer] swipes=77012 duplicates=389 notes=68 alerts_written=145 alerts_sent=145 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 39, 'impossible_travel': 32, 'test_then_cashout': 40, 'card_testing': 34} notes_read=65 notes_travel=60 notes_failed=3 alerts_held=0
+20:32:39 [consumer] ALERT card_testing C-604136 2036-06-04T12:29:11.623Z
+20:32:39 [detector] travel alert: card C-600280 941 km in 0.24 h, 2036-06-04T12:15:00.028Z -> 2036-06-04T12:29:29.363Z
+20:32:39 [consumer] ALERT impossible_travel C-600280 2036-06-04T12:29:29.363Z
+20:32:40 [detector] travel alert: card C-140899 3066 km in 0.72 h, 2036-06-04T11:43:57.896Z -> 2036-06-04T12:26:55.589Z
+20:32:40 [consumer] ALERT impossible_travel C-140899 2036-06-04T12:26:55.589Z
+20:32:43 [consumer] ALERT card_testing C-481879 2036-06-04T12:31:59.801Z
+20:32:44 [consumer] ALERT card_testing C-178049 2036-06-04T12:33:44.920Z
+20:32:44 [consumer] ALERT card_testing C-197816 2036-06-04T12:33:51.523Z
+20:32:48 [consumer] ALERT merchant_burst M-87217 2036-06-04T12:37:25.184Z
+20:32:49 [consumer] ALERT merchant_burst M-76252 2036-06-04T12:37:51.381Z
+20:32:49 [consumer] swipes=79105 duplicates=408 notes=68 alerts_written=153 alerts_sent=153 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 41, 'impossible_travel': 34, 'test_then_cashout': 40, 'card_testing': 38} notes_read=65 notes_travel=60 notes_failed=3 alerts_held=0
+20:32:55 [consumer] ALERT card_testing C-137415 2036-06-04T12:43:34.966Z
+20:32:56 [consumer] ALERT card_testing C-787706 2036-06-04T12:38:55.656Z
+20:32:56 [consumer] ALERT test_then_cashout C-533360 2036-06-04T12:14:20.872Z
+20:32:59 [consumer] swipes=81249 duplicates=422 notes=68 alerts_written=156 alerts_sent=156 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 41, 'impossible_travel': 34, 'test_then_cashout': 41, 'card_testing': 40} notes_read=65 notes_travel=60 notes_failed=3 alerts_held=0
+20:33:02 [notes] note nta877e4af67 card C-694860: New York 2036-06-21 to 2036-06-22 (0.7s)
+20:33:04 [notes] note nt001965f96e card C-511647: Montreal 2036-07-16 to 2036-07-24 (0.5s)
+20:33:05 [consumer] ALERT card_testing C-668210 2036-06-04T12:52:49.441Z
+20:33:06 [consumer] ALERT card_testing C-502385 2036-06-04T12:53:43.872Z
+20:33:09 [consumer] ALERT card_testing C-219464 2036-06-04T12:56:39.328Z
+20:33:09 [consumer] swipes=83438 duplicates=435 notes=70 alerts_written=159 alerts_sent=159 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 41, 'impossible_travel': 34, 'test_then_cashout': 41, 'card_testing': 43} notes_read=67 notes_travel=62 notes_failed=3 alerts_held=0
+20:33:09 [consumer] ALERT test_then_cashout C-603884 2036-06-04T12:27:12.265Z
+20:33:10 [notes] note nt491bc0bd03 try 1 failed: TypeError: strptime() argument 1 must be str, not None
+20:33:12 [consumer] ALERT test_then_cashout C-887796 2036-06-04T12:30:13.189Z
+20:33:13 [notes] note nt491bc0bd03 try 2 failed: TypeError: strptime() argument 1 must be str, not None
+20:33:14 [consumer] ALERT merchant_burst M-31515 2036-06-04T13:01:54.456Z
+20:33:14 [detector] travel alert: card C-469715 1368 km in 0.14 h, 2036-06-04T12:46:53.857Z -> 2036-06-04T12:55:23.452Z
+20:33:14 [consumer] ALERT impossible_travel C-469715 2036-06-04T12:55:23.452Z
+20:33:16 [consumer] ALERT merchant_burst M-23350 2036-06-04T13:04:33.667Z
+20:33:19 [consumer] ALERT test_then_cashout C-353554 2036-06-04T12:37:07.166Z
+20:33:19 [consumer] ALERT card_testing C-053354 2036-06-04T13:07:21.965Z
+20:33:19 [consumer] swipes=85677 duplicates=444 notes=74 alerts_written=166 alerts_sent=166 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 43, 'impossible_travel': 35, 'test_then_cashout': 44, 'card_testing': 44} notes_read=69 notes_travel=62 notes_failed=4 alerts_held=0
+20:33:20 [consumer] ALERT card_testing C-089105 2036-06-04T13:08:28.774Z
+20:33:20 [detector] travel alert: card C-687594 3590 km in 0.44 h, 2036-06-04T12:34:12.928Z -> 2036-06-04T13:00:27.909Z
+20:33:20 [consumer] ALERT impossible_travel C-687594 2036-06-04T13:00:27.909Z
+20:33:22 [notes] note nt5b6e154e49 card C-575017: Seattle 2036-06-04 to 2036-06-05 (0.5s)
+20:33:25 [consumer] ALERT merchant_burst M-00486 2036-06-04T13:13:24.054Z
+20:33:25 [consumer] ALERT card_testing C-435604 2036-06-04T13:13:54.819Z
+20:33:26 [detector] travel alert: card C-142229 6056 km in 0.75 h, 2036-06-04T12:29:26.786Z -> 2036-06-04T13:14:26.786Z
+20:33:26 [consumer] ALERT impossible_travel C-142229 2036-06-04T13:14:26.786Z
+20:33:29 [consumer] ALERT test_then_cashout C-970056 2036-06-04T12:47:33.911Z
+20:33:29 [consumer] swipes=87968 duplicates=455 notes=76 alerts_written=172 alerts_sent=172 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 44, 'impossible_travel': 37, 'test_then_cashout': 45, 'card_testing': 46} notes_read=72 notes_travel=63 notes_failed=4 alerts_held=0
+20:33:34 [consumer] ALERT merchant_burst M-93878 2036-06-04T13:23:57.151Z
+20:33:36 [consumer] ALERT merchant_burst M-72126 2036-06-04T13:26:25.874Z
+20:33:37 [detector] travel alert: card C-965599 6068 km in 0.70 h, 2036-06-04T12:44:48.647Z -> 2036-06-04T13:26:44.021Z
+20:33:37 [consumer] ALERT impossible_travel C-965599 2036-06-04T13:26:44.021Z
+20:33:38 [consumer] ALERT test_then_cashout C-822664 2036-06-04T12:58:03.499Z
+20:33:38 [consumer] ALERT test_then_cashout C-150354 2036-06-04T12:58:26.640Z
+20:33:38 [consumer] ALERT card_testing C-092499 2036-06-04T13:28:38.129Z
+20:33:39 [consumer] ALERT merchant_burst M-75040 2036-06-04T13:29:07.909Z
+20:33:39 [detector] travel alert: card C-034735 1368 km in 0.24 h, 2036-06-04T13:15:01.172Z -> 2036-06-04T13:29:17.258Z
+20:33:39 [consumer] ALERT impossible_travel C-034735 2036-06-04T13:29:17.258Z
+20:33:39 [consumer] swipes=90311 duplicates=467 notes=76 alerts_written=180 alerts_sent=180 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 47, 'impossible_travel': 39, 'test_then_cashout': 47, 'card_testing': 47} notes_read=72 notes_travel=63 notes_failed=4 alerts_held=0
+20:33:41 [consumer] ALERT merchant_burst M-05781 2036-06-04T13:32:01.947Z
+20:33:42 [notes] note nt64567cf862 card C-736352: Denver 2036-06-03 to 2036-06-09 (0.6s)
+20:33:43 [notes] note nt5f260c2a36 card C-830285: New York 2036-06-04 to 2036-06-10 (0.5s)
+20:33:49 [consumer] swipes=92702 duplicates=481 notes=78 alerts_written=181 alerts_sent=181 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 48, 'impossible_travel': 39, 'test_then_cashout': 47, 'card_testing': 47} notes_read=74 notes_travel=65 notes_failed=4 alerts_held=0
+20:33:49 [detector] travel alert: card C-830312 2868 km in 0.37 h, 2036-06-04T13:19:02.485Z -> 2036-06-04T13:41:21.259Z
+20:33:49 [consumer] ALERT impossible_travel C-830312 2036-06-04T13:41:21.259Z
+20:33:52 [consumer] ALERT test_then_cashout C-075273 2036-06-04T13:14:10.140Z
+20:33:57 [consumer] ALERT merchant_burst M-01287 2036-06-04T13:50:52.497Z
+20:33:58 [consumer] ALERT merchant_burst M-97869 2036-06-04T13:51:48.835Z
+20:33:59 [consumer] swipes=95146 duplicates=494 notes=78 alerts_written=185 alerts_sent=185 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 50, 'impossible_travel': 40, 'test_then_cashout': 48, 'card_testing': 47} notes_read=74 notes_travel=65 notes_failed=4 alerts_held=0
+20:34:00 [consumer] ALERT merchant_burst M-12443 2036-06-04T13:54:32.837Z
+20:34:01 [consumer] ALERT merchant_burst M-02780 2036-06-04T13:55:17.161Z
+20:34:05 [notes] note ntb89f452a59 card C-292537: Miami 2036-06-04 to 2036-06-06 (0.6s)
+20:34:06 [consumer] ALERT card_testing C-638803 2036-06-04T14:01:25.347Z
+20:34:06 [detector] travel alert: card C-583409 793 km in 0.11 h, 2036-06-04T13:55:15.181Z -> 2036-06-04T14:01:36.174Z
+20:34:06 [consumer] ALERT impossible_travel C-583409 2036-06-04T14:01:36.174Z
+20:34:06 [detector] travel alert: card C-196941 917 km in 0.08 h, 2036-06-04T13:50:22.000Z -> 2036-06-04T13:55:22.413Z
+20:34:06 [consumer] ALERT impossible_travel C-196941 2036-06-04T13:55:22.413Z
+20:34:09 [consumer] swipes=97643 duplicates=509 notes=80 alerts_written=190 alerts_sent=190 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 52, 'impossible_travel': 42, 'test_then_cashout': 48, 'card_testing': 48} notes_read=76 notes_travel=66 notes_failed=4 alerts_held=0
+20:34:09 [consumer] ALERT card_testing C-538619 2036-06-04T14:05:57.696Z
+20:34:14 [detector] travel alert: card C-128941 2870 km in 0.74 h, 2036-06-04T13:27:40.400Z -> 2036-06-04T14:12:02.123Z
+20:34:14 [consumer] ALERT impossible_travel C-128941 2036-06-04T14:12:02.123Z
+20:34:14 [consumer] ALERT card_testing C-510901 2036-06-04T14:12:42.214Z
+20:34:15 [detector] travel alert: card C-196942 782 km in 0.07 h, 2036-06-04T14:09:27.262Z -> 2036-06-04T14:13:51.814Z
+20:34:15 [consumer] ALERT impossible_travel C-196942 2036-06-04T14:13:51.814Z
+20:34:17 [detector] travel alert: card C-265243 1796 km in 0.28 h, 2036-06-04T14:00:38.815Z -> 2036-06-04T14:17:19.606Z
+20:34:17 [consumer] ALERT impossible_travel C-265243 2036-06-04T14:17:19.606Z
+20:34:17 [consumer] ALERT merchant_burst M-21264 2036-06-04T14:17:32.838Z
+20:34:19 [consumer] swipes=100201 duplicates=520 notes=80 alerts_written=196 alerts_sent=196 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 53, 'impossible_travel': 45, 'test_then_cashout': 48, 'card_testing': 50} notes_read=76 notes_travel=66 notes_failed=4 alerts_held=0
+20:34:21 [consumer] ALERT test_then_cashout C-457994 2036-06-04T13:53:08.994Z
+20:34:22 [consumer] ALERT test_then_cashout C-354543 2036-06-04T13:53:28.736Z
+20:34:24 [consumer] ALERT test_then_cashout C-658905 2036-06-04T13:55:44.566Z
+20:34:24 [detector] travel alert: card C-819849 799 km in 0.18 h, 2036-06-04T14:15:30.826Z -> 2036-06-04T14:26:22.531Z
+20:34:24 [consumer] ALERT impossible_travel C-819849 2036-06-04T14:26:22.531Z
+20:34:25 [consumer] ALERT merchant_burst M-24084 2036-06-04T14:27:57.148Z
+20:34:28 [consumer] ALERT card_testing C-947961 2036-06-04T14:32:48.178Z
+20:34:29 [consumer] swipes=102809 duplicates=532 notes=80 alerts_written=202 alerts_sent=202 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 54, 'impossible_travel': 46, 'test_then_cashout': 51, 'card_testing': 51} notes_read=76 notes_travel=66 notes_failed=4 alerts_held=0
+20:34:31 [detector] travel alert: card C-748219 1362 km in 0.12 h, 2036-06-04T14:30:42.540Z -> 2036-06-04T14:37:41.484Z
+20:34:31 [consumer] ALERT impossible_travel C-748219 2036-06-04T14:37:41.484Z
+20:34:32 [consumer] ALERT test_then_cashout C-685631 2036-06-04T14:08:00.370Z
+20:34:35 [consumer] ALERT card_testing C-368273 2036-06-04T14:43:13.607Z
+20:34:35 [consumer] ALERT merchant_burst M-00528 2036-06-04T14:43:52.193Z
+20:34:35 [notes] note nt587c05027d try 1 failed: TypeError: strptime() argument 1 must be str, not None
+20:34:36 [consumer] ALERT test_then_cashout C-651994 2036-06-04T14:13:44.577Z
+20:34:37 [consumer] ALERT card_testing C-943731 2036-06-04T14:45:40.551Z
+20:34:37 [notes] note nt587c05027d try 2 failed: TypeError: strptime() argument 1 must be str, not None
+20:34:39 [consumer] swipes=105462 duplicates=549 notes=81 alerts_written=208 alerts_sent=208 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 55, 'impossible_travel': 47, 'test_then_cashout': 53, 'card_testing': 53} notes_read=76 notes_travel=66 notes_failed=5 alerts_held=0
+20:34:41 [detector] travel alert: card C-258157 6050 km in 0.82 h, 2036-06-04T14:02:59.424Z -> 2036-06-04T14:52:12.497Z
+20:34:41 [consumer] ALERT impossible_travel C-258157 2036-06-04T14:52:12.497Z
+20:34:45 [consumer] ALERT test_then_cashout C-380345 2036-06-04T14:28:33.649Z
+20:34:45 [consumer] ALERT card_testing C-089966 2036-06-04T14:58:53.985Z
+20:34:45 [consumer] ALERT merchant_burst M-45385 2036-06-04T14:59:13.204Z
+20:34:46 [consumer] ALERT test_then_cashout C-062955 2036-06-04T14:30:28.531Z
+20:34:47 [consumer] ALERT merchant_burst M-12795 2036-06-04T15:01:18.135Z
+20:34:49 [consumer] swipes=108191 duplicates=560 notes=81 alerts_written=214 alerts_sent=214 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 57, 'impossible_travel': 48, 'test_then_cashout': 55, 'card_testing': 54} notes_read=76 notes_travel=66 notes_failed=5 alerts_held=0
+20:34:49 [consumer] ALERT card_testing C-257595 2036-06-04T15:05:18.230Z
+20:34:51 [consumer] ALERT merchant_burst M-85238 2036-06-04T15:07:37.086Z
+20:34:53 [consumer] ALERT test_then_cashout C-451190 2036-06-04T14:41:19.858Z
+20:34:55 [consumer] ALERT merchant_burst M-03782 2036-06-04T15:13:33.862Z
+20:34:56 [notes] note nta25f907b9e try 1 failed: TypeError: strptime() argument 1 must be str, not None
+20:34:57 [notes] note nta25f907b9e try 2 failed: TypeError: strptime() argument 1 must be str, not None
+20:34:57 [consumer] ALERT card_testing C-132917 2036-06-04T15:17:47.166Z
+20:34:58 [consumer] ALERT card_testing C-637888 2036-06-04T15:18:24.082Z
+20:34:58 [consumer] ALERT card_testing C-974061 2036-06-04T15:19:05.985Z
+20:34:59 [consumer] swipes=111004 duplicates=569 notes=82 alerts_written=221 alerts_sent=221 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 59, 'impossible_travel': 48, 'test_then_cashout': 56, 'card_testing': 58} notes_read=76 notes_travel=66 notes_failed=6 alerts_held=0
+20:35:00 [consumer] ALERT card_testing C-606686 2036-06-04T15:22:52.336Z
+20:35:01 [consumer] ALERT test_then_cashout C-621308 2036-06-04T14:53:35.984Z
+20:35:04 [consumer] ALERT merchant_burst M-23366 2036-06-04T15:28:33.966Z
+20:35:05 [detector] travel alert: card C-741803 881 km in 0.16 h, 2036-06-04T15:20:36.007Z -> 2036-06-04T15:30:01.958Z
+20:35:05 [consumer] ALERT impossible_travel C-741803 2036-06-04T15:30:01.958Z
+20:35:07 [detector] travel alert: card C-511647 3692 km in 0.31 h, 2036-06-04T15:14:24.348Z -> 2036-06-04T15:33:13.709Z
+20:35:07 [consumer] ALERT impossible_travel C-511647 2036-06-04T15:33:13.709Z
+20:35:08 [consumer] ALERT merchant_burst M-15475 2036-06-04T15:35:37.072Z
+20:35:09 [consumer] swipes=113853 duplicates=581 notes=83 alerts_written=227 alerts_sent=227 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 61, 'impossible_travel': 50, 'test_then_cashout': 57, 'card_testing': 59} notes_read=77 notes_travel=66 notes_failed=6 alerts_held=0
+20:35:14 [detector] travel alert: card C-285243 6042 km in 0.70 h, 2036-06-04T15:03:25.942Z -> 2036-06-04T15:45:17.999Z
+20:35:14 [consumer] ALERT impossible_travel C-285243 2036-06-04T15:45:17.999Z
+20:35:14 [consumer] ALERT test_then_cashout C-284129 2036-06-04T15:16:03.938Z
+20:35:15 [consumer] ALERT merchant_burst M-61047 2036-06-04T15:46:59.505Z
+20:35:15 [detector] travel alert: card C-694860 889 km in 0.14 h, 2036-06-04T15:38:50.540Z -> 2036-06-04T15:47:00.552Z
+20:35:15 [consumer] ALERT impossible_travel C-694860 2036-06-04T15:47:00.552Z
+20:35:15 [detector] travel alert: card C-944051 3068 km in 0.44 h, 2036-06-04T15:20:58.707Z -> 2036-06-04T15:47:15.941Z
+20:35:15 [consumer] ALERT impossible_travel C-944051 2036-06-04T15:47:15.941Z
+20:35:19 [consumer] swipes=116768 duplicates=596 notes=83 alerts_written=232 alerts_sent=232 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 62, 'impossible_travel': 53, 'test_then_cashout': 58, 'card_testing': 59} notes_read=77 notes_travel=66 notes_failed=6 alerts_held=0
+20:35:19 [consumer] ALERT card_testing C-889021 2036-06-04T15:53:29.447Z
+20:35:19 [consumer] ALERT merchant_burst M-73725 2036-06-04T15:54:12.562Z
+20:35:23 [consumer] ALERT merchant_burst M-27657 2036-06-04T16:00:00.294Z
+20:35:26 [consumer] ALERT card_testing C-474318 2036-06-04T16:05:11.728Z
+20:35:26 [consumer] ALERT merchant_burst M-25482 2036-06-04T16:05:42.645Z
+20:35:28 [consumer] ALERT card_testing C-506234 2036-06-04T16:07:43.062Z
+20:35:28 [consumer] ALERT merchant_burst M-20698 2036-06-04T16:08:17.475Z
+20:35:28 [consumer] ALERT test_then_cashout C-981745 2036-06-04T15:37:23.176Z
+20:35:29 [consumer] swipes=119733 duplicates=622 notes=84 alerts_written=240 alerts_sent=240 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 66, 'impossible_travel': 53, 'test_then_cashout': 59, 'card_testing': 62} notes_read=78 notes_travel=66 notes_failed=6 alerts_held=0
+20:35:30 [consumer] ALERT merchant_burst M-16639 2036-06-04T16:10:08.806Z
+20:35:31 [consumer] ALERT merchant_burst M-55624 2036-06-04T16:12:22.112Z
+20:35:32 [consumer] ALERT test_then_cashout C-665274 2036-06-04T15:42:36.148Z
+20:35:33 [consumer] ALERT card_testing C-955719 2036-06-04T16:15:08.798Z
+20:35:33 [detector] travel alert: card C-844696 1817 km in 0.24 h, 2036-06-04T16:01:28.907Z -> 2036-06-04T16:15:46.925Z
+20:35:33 [consumer] ALERT impossible_travel C-844696 2036-06-04T16:15:46.925Z
+20:35:34 [consumer] ALERT test_then_cashout C-992271 2036-06-04T15:47:20.317Z
+20:35:36 [consumer] ALERT card_testing C-960914 2036-06-04T16:19:55.424Z
+20:35:36 [consumer] ALERT test_then_cashout C-046354 2036-06-04T15:50:10.683Z
+20:35:38 [consumer] ALERT card_testing C-551850 2036-06-04T16:23:42.142Z
+20:35:39 [consumer] swipes=122772 duplicates=642 notes=84 alerts_written=249 alerts_sent=249 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 68, 'impossible_travel': 54, 'test_then_cashout': 62, 'card_testing': 65} notes_read=78 notes_travel=66 notes_failed=6 alerts_held=0
+20:35:40 [consumer] ALERT merchant_burst M-50490 2036-06-04T16:26:18.888Z
+20:35:40 [detector] travel alert: card C-087571 2860 km in 0.53 h, 2036-06-04T15:55:11.241Z -> 2036-06-04T16:26:50.925Z
+20:35:40 [consumer] ALERT impossible_travel C-087571 2036-06-04T16:26:50.925Z
+20:35:44 [consumer] ALERT merchant_burst M-46958 2036-06-04T16:33:15.295Z
+20:35:45 [detector] travel alert: card C-411348 787 km in 0.07 h, 2036-06-04T16:30:01.835Z -> 2036-06-04T16:34:31.337Z
+20:35:45 [consumer] ALERT impossible_travel C-411348 2036-06-04T16:34:31.337Z
+20:35:46 [detector] travel alert: card C-113778 887 km in 0.13 h, 2036-06-04T16:25:20.472Z -> 2036-06-04T16:33:19.220Z
+20:35:46 [consumer] ALERT impossible_travel C-113778 2036-06-04T16:33:19.220Z
+20:35:46 [consumer] ALERT test_then_cashout C-647051 2036-06-04T16:06:44.419Z
+20:35:48 [consumer] ALERT test_then_cashout C-275277 2036-06-04T16:10:33.138Z
+20:35:49 [consumer] swipes=125887 duplicates=653 notes=84 alerts_written=256 alerts_sent=256 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 70, 'impossible_travel': 57, 'test_then_cashout': 64, 'card_testing': 65} notes_read=78 notes_travel=66 notes_failed=6 alerts_held=0
+20:35:49 [consumer] ALERT test_then_cashout C-951663 2036-06-04T16:12:24.123Z
+20:35:54 [consumer] ALERT test_then_cashout C-801380 2036-06-04T16:20:33.461Z
+20:35:58 [consumer] ALERT card_testing C-326471 2036-06-04T16:56:59.221Z
+20:35:59 [consumer] swipes=129063 duplicates=669 notes=84 alerts_written=259 alerts_sent=259 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 70, 'impossible_travel': 57, 'test_then_cashout': 66, 'card_testing': 66} notes_read=78 notes_travel=66 notes_failed=6 alerts_held=0
+20:36:00 [consumer] ALERT merchant_burst M-26718 2036-06-04T17:01:02.203Z
+20:36:02 [consumer] ALERT test_then_cashout C-334683 2036-06-04T16:31:57.294Z
+20:36:02 [consumer] ALERT card_testing C-992803 2036-06-04T17:02:52.500Z
+20:36:04 [detector] travel alert: card C-356745 2889 km in 0.75 h, 2036-06-04T16:21:05.817Z -> 2036-06-04T17:06:05.817Z
+20:36:04 [consumer] ALERT impossible_travel C-356745 2036-06-04T17:06:05.817Z
+20:36:08 [consumer] ALERT merchant_burst M-10119 2036-06-04T17:12:58.247Z
+20:36:08 [consumer] ALERT card_testing C-797334 2036-06-04T17:13:00.737Z
+20:36:09 [consumer] swipes=132313 duplicates=685 notes=84 alerts_written=265 alerts_sent=265 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 72, 'impossible_travel': 58, 'test_then_cashout': 67, 'card_testing': 68} notes_read=78 notes_travel=66 notes_failed=6 alerts_held=0
+20:36:11 [consumer] ALERT card_testing C-417485 2036-06-04T17:17:00.305Z
+20:36:13 [consumer] ALERT card_testing C-800563 2036-06-04T17:20:46.639Z
+20:36:15 [consumer] ALERT test_then_cashout C-419648 2036-06-04T16:52:21.732Z
+20:36:15 [consumer] ALERT card_testing C-195627 2036-06-04T17:23:51.388Z
+20:36:16 [consumer] ALERT card_testing C-225947 2036-06-04T17:24:33.289Z
+20:36:18 [consumer] ALERT card_testing C-793770 2036-06-04T17:27:46.632Z
+20:36:18 [detector] travel alert: card C-537605 911 km in 0.08 h, 2036-06-04T17:23:35.668Z -> 2036-06-04T17:28:39.954Z
+20:36:18 [consumer] ALERT impossible_travel C-537605 2036-06-04T17:28:39.954Z
+20:36:19 [consumer] swipes=135639 duplicates=697 notes=84 alerts_written=272 alerts_sent=272 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 72, 'impossible_travel': 59, 'test_then_cashout': 68, 'card_testing': 73} notes_read=78 notes_travel=66 notes_failed=6 alerts_held=0
+20:36:20 [consumer] ALERT merchant_burst M-47183 2036-06-04T17:30:44.042Z
+20:36:20 [consumer] ALERT test_then_cashout C-920983 2036-06-04T17:01:53.110Z
+20:36:25 [detector] travel alert: card C-863375 2285 km in 0.27 h, 2036-06-04T17:23:28.351Z -> 2036-06-04T17:39:29.027Z
+20:36:25 [consumer] ALERT impossible_travel C-863375 2036-06-04T17:39:29.027Z
+20:36:26 [consumer] ALERT test_then_cashout C-041460 2036-06-04T17:09:45.024Z
+20:36:26 [consumer] ALERT test_then_cashout C-681121 2036-06-04T17:10:44.796Z
+20:36:27 [consumer] ALERT merchant_burst M-16949 2036-06-04T17:41:48.723Z
+20:36:29 [consumer] swipes=139034 duplicates=711 notes=84 alerts_written=278 alerts_sent=278 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 74, 'impossible_travel': 60, 'test_then_cashout': 71, 'card_testing': 73} notes_read=78 notes_travel=66 notes_failed=6 alerts_held=0
+20:36:29 [consumer] ALERT card_testing C-862828 2036-06-04T17:46:19.938Z
+20:36:30 [consumer] ALERT test_then_cashout C-623607 2036-06-04T17:16:21.720Z
+20:36:30 [detector] travel alert: card C-954384 901 km in 0.09 h, 2036-06-04T17:41:52.389Z -> 2036-06-04T17:47:11.607Z
+20:36:30 [consumer] ALERT impossible_travel C-954384 2036-06-04T17:47:11.607Z
+20:36:35 [consumer] ALERT test_then_cashout C-921031 2036-06-04T17:24:28.742Z
+20:36:37 [consumer] ALERT card_testing C-335785 2036-06-04T17:58:09.704Z
+20:36:37 [detector] travel alert: card C-131032 2870 km in 0.25 h, 2036-06-04T17:44:40.156Z -> 2036-06-04T17:59:25.873Z
+20:36:37 [consumer] ALERT impossible_travel C-131032 2036-06-04T17:59:25.873Z
+20:36:38 [consumer] ALERT merchant_burst M-95142 2036-06-04T18:00:14.341Z
+20:36:38 [consumer] ALERT card_testing C-325916 2036-06-04T18:00:33.452Z
+20:36:39 [detector] travel alert: card C-374947 477 km in 0.21 h, 2036-06-04T17:49:29.024Z -> 2036-06-04T18:01:52.593Z
+20:36:39 [consumer] ALERT impossible_travel C-374947 2036-06-04T18:01:52.593Z
+20:36:39 [consumer] swipes=142505 duplicates=725 notes=85 alerts_written=287 alerts_sent=287 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 75, 'impossible_travel': 63, 'test_then_cashout': 73, 'card_testing': 76} notes_read=79 notes_travel=66 notes_failed=6 alerts_held=0
+20:36:40 [detector] travel alert: card C-694401 1815 km in 0.44 h, 2036-06-04T17:36:45.465Z -> 2036-06-04T18:03:15.243Z
+20:36:40 [consumer] ALERT impossible_travel C-694401 2036-06-04T18:03:15.243Z
+20:36:40 [detector] travel alert: card C-925825 1375 km in 0.12 h, 2036-06-04T17:56:14.658Z -> 2036-06-04T18:03:30.126Z
+20:36:40 [consumer] ALERT impossible_travel C-925825 2036-06-04T18:03:30.126Z
+20:36:41 [consumer] ALERT merchant_burst M-58947 2036-06-04T18:04:38.729Z
+20:36:41 [consumer] ALERT card_testing C-666480 2036-06-04T18:04:58.471Z
+20:36:41 [consumer] ALERT card_testing C-555873 2036-06-04T18:05:14.416Z
+20:36:42 [consumer] ALERT merchant_burst M-21570 2036-06-04T18:06:51.531Z
+20:36:44 [detector] travel alert: card C-335872 880 km in 0.15 h, 2036-06-04T18:00:59.218Z -> 2036-06-04T18:09:58.022Z
+20:36:44 [consumer] ALERT impossible_travel C-335872 2036-06-04T18:09:58.022Z
+20:36:45 [consumer] ALERT test_then_cashout C-230376 2036-06-04T17:40:27.596Z
+20:36:45 [detector] travel alert: card C-051840 1364 km in 0.21 h, 2036-06-04T17:59:09.107Z -> 2036-06-04T18:11:39.371Z
+20:36:45 [consumer] ALERT impossible_travel C-051840 2036-06-04T18:11:39.371Z
+20:36:46 [consumer] ALERT merchant_burst M-91686 2036-06-04T18:12:06.426Z
+20:36:47 [detector] travel alert: card C-926680 6040 km in 0.75 h, 2036-06-04T17:29:05.618Z -> 2036-06-04T18:14:05.618Z
+20:36:47 [consumer] ALERT impossible_travel C-926680 2036-06-04T18:14:05.618Z
+20:36:48 [consumer] ALERT card_testing C-216670 2036-06-04T18:15:16.743Z
+20:36:48 [detector] travel alert: card C-066410 2875 km in 0.82 h, 2036-06-04T17:26:46.443Z -> 2036-06-04T18:15:59.776Z
+20:36:48 [consumer] ALERT impossible_travel C-066410 2036-06-04T18:15:59.776Z
+20:36:49 [consumer] ALERT card_testing C-790864 2036-06-04T18:16:30.909Z
+20:36:49 [consumer] ALERT merchant_burst M-37727 2036-06-04T18:17:06.517Z
+20:36:49 [consumer] swipes=146047 duplicates=746 notes=85 alerts_written=302 alerts_sent=302 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 79, 'impossible_travel': 69, 'test_then_cashout': 74, 'card_testing': 80} notes_read=79 notes_travel=66 notes_failed=6 alerts_held=0
+20:36:50 [consumer] ALERT test_then_cashout C-973866 2036-06-04T17:47:30.684Z
+20:36:50 [consumer] ALERT test_then_cashout C-976604 2036-06-04T17:47:35.193Z
+20:36:50 [detector] travel alert: card C-342150 877 km in 0.12 h, 2036-06-04T18:11:12.385Z -> 2036-06-04T18:18:33.070Z
+20:36:50 [consumer] ALERT impossible_travel C-342150 2036-06-04T18:18:33.070Z
+20:36:53 [detector] travel alert: card C-830679 3676 km in 0.58 h, 2036-06-04T17:41:54.754Z -> 2036-06-04T18:16:35.637Z
+20:36:53 [consumer] ALERT impossible_travel C-830679 2036-06-04T18:16:35.637Z
+20:36:53 [consumer] ALERT test_then_cashout C-534328 2036-06-04T17:52:54.096Z
+20:36:53 [detector] travel alert: card C-979873 6043 km in 0.75 h, 2036-06-04T17:38:58.643Z -> 2036-06-04T18:23:58.643Z
+20:36:53 [consumer] ALERT impossible_travel C-979873 2036-06-04T18:23:58.643Z
+20:36:54 [detector] travel alert: card C-461869 474 km in 0.14 h, 2036-06-04T18:16:57.387Z -> 2036-06-04T18:25:32.576Z
+20:36:54 [consumer] ALERT impossible_travel C-461869 2036-06-04T18:25:32.576Z
+20:36:55 [consumer] ALERT test_then_cashout C-668383 2036-06-04T17:55:48.471Z
+20:36:57 [consumer] ALERT test_then_cashout C-301603 2036-06-04T17:59:33.891Z
+20:36:59 [consumer] swipes=149667 duplicates=766 notes=85 alerts_written=311 alerts_sent=311 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 79, 'impossible_travel': 73, 'test_then_cashout': 79, 'card_testing': 80} notes_read=79 notes_travel=66 notes_failed=6 alerts_held=0
+20:37:00 [consumer] ALERT test_then_cashout C-777397 2036-06-04T18:04:02.557Z
+20:37:01 [consumer] ALERT test_then_cashout C-283495 2036-06-04T18:04:37.008Z
+20:37:01 [consumer] ALERT card_testing C-380018 2036-06-04T18:35:47.858Z
+20:37:01 [consumer] ALERT merchant_burst M-97426 2036-06-04T18:35:57.582Z
+20:37:02 [consumer] ALERT merchant_burst M-55990 2036-06-04T18:37:14.876Z
+20:37:04 [detector] travel alert: card C-025084 1809 km in 0.48 h, 2036-06-04T18:12:34.239Z -> 2036-06-04T18:41:15.448Z
+20:37:04 [consumer] ALERT impossible_travel C-025084 2036-06-04T18:41:15.448Z
+20:37:06 [consumer] ALERT card_testing C-159951 2036-06-04T18:44:08.477Z
+20:37:09 [consumer] swipes=153367 duplicates=787 notes=85 alerts_written=318 alerts_sent=318 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 81, 'impossible_travel': 74, 'test_then_cashout': 81, 'card_testing': 82} notes_read=79 notes_travel=66 notes_failed=6 alerts_held=0
+20:37:10 [consumer] ALERT test_then_cashout C-992959 2036-06-04T18:21:25.044Z
+20:37:12 [consumer] ALERT card_testing C-731727 2036-06-04T18:54:18.574Z
+20:37:16 [detector] travel alert: card C-395131 2287 km in 0.71 h, 2036-06-04T18:18:16.730Z -> 2036-06-04T19:00:57.672Z
+20:37:16 [consumer] ALERT impossible_travel C-395131 2036-06-04T19:00:57.672Z
+20:37:19 [consumer] swipes=157140 duplicates=816 notes=85 alerts_written=321 alerts_sent=321 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 81, 'impossible_travel': 75, 'test_then_cashout': 82, 'card_testing': 83} notes_read=79 notes_travel=66 notes_failed=6 alerts_held=0
+20:37:20 [consumer] ALERT merchant_burst M-95845 2036-06-04T19:08:51.554Z
+20:37:21 [detector] travel alert: card C-426386 2864 km in 0.36 h, 2036-06-04T18:48:26.737Z -> 2036-06-04T19:09:45.044Z
+20:37:21 [consumer] ALERT impossible_travel C-426386 2036-06-04T19:09:45.044Z
+20:37:21 [consumer] ALERT card_testing C-719945 2036-06-04T19:10:39.950Z
+20:37:22 [detector] travel alert: card C-936360 2870 km in 0.38 h, 2036-06-04T18:47:54.823Z -> 2036-06-04T19:10:43.146Z
+20:37:22 [consumer] ALERT impossible_travel C-936360 2036-06-04T19:10:43.146Z
+20:37:23 [consumer] ALERT card_testing C-762828 2036-06-04T19:12:45.383Z
+20:37:23 [consumer] ALERT test_then_cashout C-765440 2036-06-04T18:42:31.484Z
+20:37:25 [consumer] ALERT card_testing C-430593 2036-06-04T19:17:19.392Z
+20:37:25 [consumer] ALERT card_testing C-447449 2036-06-04T19:17:32.194Z
+20:37:25 [consumer] ALERT test_then_cashout C-193965 2036-06-04T18:47:24.122Z
+20:37:28 [consumer] ALERT card_testing C-614535 2036-06-04T19:23:00.270Z
+20:37:29 [consumer] swipes=160995 duplicates=846 notes=86 alerts_written=331 alerts_sent=331 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 82, 'impossible_travel': 77, 'test_then_cashout': 84, 'card_testing': 88} notes_read=80 notes_travel=66 notes_failed=6 alerts_held=0
+20:37:30 [consumer] ALERT card_testing C-664715 2036-06-04T19:26:57.474Z
+20:37:31 [consumer] ALERT merchant_burst M-48497 2036-06-04T19:28:02.788Z
+20:37:31 [consumer] ALERT test_then_cashout C-953187 2036-06-04T18:57:03.876Z
+20:37:32 [consumer] ALERT test_then_cashout C-229962 2036-06-04T18:58:12.654Z
+20:37:32 [consumer] ALERT card_testing C-187641 2036-06-04T19:30:37.942Z
+20:37:33 [consumer] ALERT test_then_cashout C-201824 2036-06-04T19:00:31.588Z
+20:37:34 [detector] travel alert: card C-372154 3575 km in 0.60 h, 2036-06-04T18:57:31.371Z -> 2036-06-04T19:33:34.465Z
+20:37:34 [consumer] ALERT impossible_travel C-372154 2036-06-04T19:33:34.465Z
+20:37:35 [consumer] ALERT test_then_cashout C-969665 2036-06-04T19:06:01.049Z
+20:37:36 [consumer] ALERT card_testing C-701924 2036-06-04T19:36:36.444Z
+20:37:37 [detector] travel alert: card C-058548 2876 km in 0.46 h, 2036-06-04T19:11:22.146Z -> 2036-06-04T19:39:15.583Z
+20:37:37 [consumer] ALERT impossible_travel C-058548 2036-06-04T19:39:15.583Z
+20:37:38 [consumer] ALERT test_then_cashout C-051174 2036-06-04T19:12:08.218Z
+20:37:39 [consumer] swipes=164951 duplicates=863 notes=86 alerts_written=342 alerts_sent=342 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 83, 'impossible_travel': 79, 'test_then_cashout': 89, 'card_testing': 91} notes_read=80 notes_travel=66 notes_failed=6 alerts_held=0
+20:37:40 [detector] travel alert: card C-260964 2892 km in 0.85 h, 2036-06-04T18:55:05.538Z -> 2036-06-04T19:46:08.408Z
+20:37:40 [consumer] ALERT impossible_travel C-260964 2036-06-04T19:46:08.408Z
+20:37:41 [consumer] ALERT test_then_cashout C-280371 2036-06-04T19:18:13.558Z
+20:37:42 [detector] travel alert: card C-055037 888 km in 0.31 h, 2036-06-04T19:29:59.402Z -> 2036-06-04T19:48:49.873Z
+20:37:42 [consumer] ALERT impossible_travel C-055037 2036-06-04T19:48:49.873Z
+20:37:42 [consumer] ALERT merchant_burst M-32175 2036-06-04T19:50:03.527Z
+20:37:43 [consumer] ALERT merchant_burst M-55342 2036-06-04T19:50:23.633Z
+20:37:43 [consumer] ALERT merchant_burst M-31350 2036-06-04T19:51:30.042Z
+20:37:44 [consumer] ALERT card_testing C-945844 2036-06-04T19:53:17.118Z
+20:37:45 [consumer] ALERT merchant_burst M-73773 2036-06-04T19:53:47.816Z
+20:37:45 [consumer] ALERT test_then_cashout C-113459 2036-06-04T19:23:40.036Z
+20:37:46 [consumer] ALERT test_then_cashout C-958929 2036-06-04T19:27:27.189Z
+20:37:47 [consumer] ALERT merchant_burst M-20183 2036-06-04T19:57:39.542Z
+20:37:48 [consumer] ALERT card_testing C-889198 2036-06-04T20:00:41.786Z
+20:37:49 [consumer] ALERT card_testing C-506872 2036-06-04T20:01:43.413Z
+20:37:49 [consumer] swipes=168999 duplicates=874 notes=86 alerts_written=355 alerts_sent=355 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 88, 'impossible_travel': 81, 'test_then_cashout': 92, 'card_testing': 94} notes_read=80 notes_travel=66 notes_failed=6 alerts_held=0
+20:37:49 [detector] travel alert: card C-792427 910 km in 0.33 h, 2036-06-04T19:44:16.013Z -> 2036-06-04T20:03:53.813Z
+20:37:49 [consumer] ALERT impossible_travel C-792427 2036-06-04T20:03:53.813Z
+20:37:50 [consumer] ALERT card_testing C-289375 2036-06-04T20:04:13.265Z
+20:37:50 [consumer] ALERT test_then_cashout C-397440 2036-06-04T19:35:11.240Z
+20:37:55 [consumer] ALERT merchant_burst M-68963 2036-06-04T20:16:27.167Z
+20:37:59 [consumer] swipes=173115 duplicates=904 notes=86 alerts_written=359 alerts_sent=359 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 89, 'impossible_travel': 82, 'test_then_cashout': 93, 'card_testing': 95} notes_read=80 notes_travel=66 notes_failed=6 alerts_held=0
+20:38:03 [consumer] ALERT merchant_burst M-31565 2036-06-04T20:34:05.432Z
+20:38:03 [consumer] ALERT test_then_cashout C-018363 2036-06-04T20:04:18.948Z
+20:38:04 [consumer] ALERT merchant_burst M-46138 2036-06-04T20:36:20.578Z
+20:38:04 [consumer] ALERT test_then_cashout C-111700 2036-06-04T20:06:04.238Z
+20:38:07 [consumer] ALERT merchant_burst M-79051 2036-06-04T20:43:23.904Z
+20:38:08 [detector] travel alert: card C-258670 799 km in 0.08 h, 2036-06-04T20:41:59.522Z -> 2036-06-04T20:46:36.560Z
+20:38:08 [consumer] ALERT impossible_travel C-258670 2036-06-04T20:46:36.560Z
+20:38:09 [consumer] swipes=177334 duplicates=929 notes=86 alerts_written=365 alerts_sent=365 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 92, 'impossible_travel': 83, 'test_then_cashout': 95, 'card_testing': 95} notes_read=80 notes_travel=66 notes_failed=6 alerts_held=0
+20:38:11 [consumer] ALERT card_testing C-042163 2036-06-04T20:52:32.153Z
+20:38:11 [consumer] ALERT card_testing C-005439 2036-06-04T20:52:50.203Z
+20:38:12 [consumer] ALERT merchant_burst M-15661 2036-06-04T20:56:17.153Z
+20:38:15 [detector] travel alert: card C-578042 935 km in 0.10 h, 2036-06-04T20:56:49.876Z -> 2036-06-04T21:02:48.309Z
+20:38:15 [consumer] ALERT impossible_travel C-578042 2036-06-04T21:02:48.309Z
+20:38:16 [consumer] ALERT card_testing C-583725 2036-06-04T21:05:05.934Z
+20:38:16 [consumer] ALERT merchant_burst M-80396 2036-06-04T21:07:02.720Z
+20:38:17 [consumer] ALERT test_then_cashout C-359315 2036-06-04T20:37:39.732Z
+20:38:17 [consumer] ALERT test_then_cashout C-228799 2036-06-04T20:38:19.501Z
+20:38:19 [consumer] swipes=181642 duplicates=955 notes=87 alerts_written=373 alerts_sent=373 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 94, 'impossible_travel': 84, 'test_then_cashout': 97, 'card_testing': 98} notes_read=81 notes_travel=66 notes_failed=6 alerts_held=0
+20:38:19 [detector] travel alert: card C-213654 3690 km in 0.75 h, 2036-06-04T20:30:22.512Z -> 2036-06-04T21:15:22.512Z
+20:38:19 [consumer] ALERT impossible_travel C-213654 2036-06-04T21:15:22.512Z
+20:38:20 [consumer] ALERT merchant_burst M-29421 2036-06-04T21:17:38.261Z
+20:38:20 [consumer] ALERT card_testing C-323347 2036-06-04T21:18:29.324Z
+20:38:22 [consumer] ALERT merchant_burst M-96108 2036-06-04T21:22:22.690Z
+20:38:23 [consumer] ALERT test_then_cashout C-321416 2036-06-04T20:55:06.561Z
+20:38:24 [detector] travel alert: card C-726621 481 km in 0.06 h, 2036-06-04T21:25:06.560Z -> 2036-06-04T21:28:35.566Z
+20:38:24 [consumer] ALERT impossible_travel C-726621 2036-06-04T21:28:35.566Z
+20:38:24 [detector] travel alert: card C-644272 2306 km in 0.22 h, 2036-06-04T21:17:28.867Z -> 2036-06-04T21:30:42.861Z
+20:38:24 [consumer] ALERT impossible_travel C-644272 2036-06-04T21:30:42.861Z
+20:38:25 [detector] travel alert: card C-822999 2861 km in 0.26 h, 2036-06-04T21:17:14.647Z -> 2036-06-04T21:32:57.594Z
+20:38:25 [consumer] ALERT impossible_travel C-822999 2036-06-04T21:32:57.594Z
+20:38:25 [detector] travel alert: card C-271760 928 km in 0.18 h, 2036-06-04T21:22:08.661Z -> 2036-06-04T21:33:06.451Z
+20:38:25 [consumer] ALERT impossible_travel C-271760 2036-06-04T21:33:06.451Z
+20:38:25 [detector] travel alert: card C-808996 3569 km in 0.74 h, 2036-06-04T20:48:43.125Z -> 2036-06-04T21:33:13.709Z
+20:38:25 [consumer] ALERT impossible_travel C-808996 2036-06-04T21:33:13.709Z
+20:38:26 [consumer] ALERT test_then_cashout C-146886 2036-06-04T21:05:05.327Z
+20:38:27 [consumer] ALERT merchant_burst M-56680 2036-06-04T21:39:34.568Z
+20:38:28 [consumer] ALERT card_testing C-206187 2036-06-04T21:40:54.369Z
+20:38:28 [consumer] ALERT merchant_burst M-81540 2036-06-04T21:42:34.562Z
+20:38:29 [detector] travel alert: card C-393779 6054 km in 0.72 h, 2036-06-04T20:59:52.682Z -> 2036-06-04T21:43:07.381Z
+20:38:29 [consumer] ALERT impossible_travel C-393779 2036-06-04T21:43:07.381Z
+20:38:29 [consumer] swipes=186043 duplicates=983 notes=87 alerts_written=388 alerts_sent=388 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 98, 'impossible_travel': 91, 'test_then_cashout': 99, 'card_testing': 100} notes_read=81 notes_travel=66 notes_failed=6 alerts_held=0
+20:38:30 [detector] travel alert: card C-817285 919 km in 0.12 h, 2036-06-04T21:38:35.655Z -> 2036-06-04T21:45:47.748Z
+20:38:30 [consumer] ALERT impossible_travel C-817285 2036-06-04T21:45:47.748Z
+20:38:30 [detector] travel alert: card C-293869 6047 km in 0.75 h, 2036-06-04T21:01:48.378Z -> 2036-06-04T21:46:48.378Z
+20:38:30 [consumer] ALERT impossible_travel C-293869 2036-06-04T21:46:48.378Z
+20:38:32 [consumer] ALERT card_testing C-536106 2036-06-04T21:50:58.864Z
+20:38:33 [consumer] ALERT merchant_burst M-88208 2036-06-04T21:55:01.814Z
+20:38:34 [consumer] ALERT card_testing C-225795 2036-06-04T21:57:39.006Z
+20:38:36 [consumer] ALERT test_then_cashout C-492868 2036-06-04T21:34:45.317Z
+20:38:36 [consumer] ALERT card_testing C-357933 2036-06-04T22:06:27.295Z
+20:38:37 [detector] travel alert: card C-559739 3677 km in 0.35 h, 2036-06-04T21:34:13.754Z -> 2036-06-04T21:55:19.693Z
+20:38:37 [consumer] ALERT impossible_travel C-559739 2036-06-04T21:55:19.693Z
+20:38:37 [consumer] ALERT merchant_burst M-11610 2036-06-04T22:10:38.403Z
+20:38:37 [consumer] ALERT test_then_cashout C-664803 2036-06-04T21:40:36.504Z
+20:38:38 [consumer] ALERT card_testing C-329340 2036-06-04T22:15:05.914Z
+20:38:38 [detector] travel alert: card C-189425 3048 km in 0.68 h, 2036-06-04T21:19:53.354Z -> 2036-06-04T22:00:43.597Z
+20:38:38 [consumer] ALERT impossible_travel C-189425 2036-06-04T22:00:43.597Z
+20:38:39 [consumer] swipes=190553 duplicates=999 notes=88 alerts_written=400 alerts_sent=400 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 100, 'impossible_travel': 95, 'test_then_cashout': 101, 'card_testing': 104} notes_read=82 notes_travel=66 notes_failed=6 alerts_held=0
+20:38:39 [detector] travel alert: card C-239271 3682 km in 0.75 h, 2036-06-04T21:34:06.063Z -> 2036-06-04T22:19:06.063Z
+20:38:39 [consumer] ALERT impossible_travel C-239271 2036-06-04T22:19:06.063Z
+20:38:42 [consumer] ALERT merchant_burst M-56787 2036-06-04T22:31:06.527Z
+20:38:43 [consumer] ALERT card_testing C-972664 2036-06-04T22:34:56.686Z
+20:38:44 [consumer] ALERT test_then_cashout C-300265 2036-06-04T22:08:04.163Z
+20:38:45 [consumer] ALERT test_then_cashout C-682744 2036-06-04T22:13:05.995Z
+20:38:47 [consumer] ALERT merchant_burst M-78648 2036-06-04T22:50:20.521Z
+20:38:47 [consumer] ALERT test_then_cashout C-314687 2036-06-04T22:20:01.293Z
+20:38:48 [consumer] ALERT merchant_burst M-93833 2036-06-04T22:54:07.887Z
+20:38:49 [consumer] ALERT card_testing C-833896 2036-06-04T22:57:40.732Z
+20:38:49 [consumer] swipes=195156 duplicates=1025 notes=88 alerts_written=409 alerts_sent=409 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 103, 'impossible_travel': 96, 'test_then_cashout': 104, 'card_testing': 106} notes_read=82 notes_travel=66 notes_failed=6 alerts_held=0
+20:38:50 [consumer] ALERT card_testing C-838402 2036-06-04T23:04:51.159Z
+20:38:50 [consumer] ALERT card_testing C-153782 2036-06-04T23:05:49.806Z
+20:38:50 [consumer] ALERT card_testing C-662541 2036-06-04T23:07:11.948Z
+20:38:51 [consumer] ALERT card_testing C-821149 2036-06-04T23:09:09.423Z
+20:38:51 [consumer] ALERT card_testing C-672126 2036-06-04T23:10:02.064Z
+20:38:51 [consumer] ALERT merchant_burst M-01551 2036-06-04T23:13:29.879Z
+20:38:52 [consumer] ALERT merchant_burst M-82498 2036-06-04T23:14:53.171Z
+20:38:52 [consumer] ALERT merchant_burst M-40784 2036-06-04T23:16:34.144Z
+20:38:52 [consumer] ALERT merchant_burst M-74786 2036-06-04T23:17:12.268Z
+20:38:52 [consumer] ALERT merchant_burst M-95209 2036-06-04T23:18:15.548Z
+20:38:53 [consumer] ALERT card_testing C-711030 2036-06-04T23:19:34.154Z
+20:38:53 [consumer] ALERT merchant_burst M-35548 2036-06-04T23:21:06.999Z
+20:38:53 [consumer] ALERT card_testing C-618944 2036-06-04T23:21:07.841Z
+20:38:54 [consumer] ALERT card_testing C-783650 2036-06-04T23:24:29.684Z
+20:38:54 [consumer] ALERT merchant_burst M-57858 2036-06-04T23:26:54.450Z
+20:38:54 [consumer] ALERT test_then_cashout C-512087 2036-06-04T22:58:11.954Z
+20:38:54 [consumer] ALERT test_then_cashout C-267968 2036-06-04T22:59:01.464Z
+20:38:55 [consumer] ALERT merchant_burst M-46693 2036-06-04T23:31:45.084Z
+20:38:55 [consumer] ALERT merchant_burst M-38437 2036-06-04T23:31:55.625Z
+20:38:55 [consumer] ALERT test_then_cashout C-226591 2036-06-04T23:01:31.372Z
+20:38:55 [consumer] ALERT merchant_burst M-65929 2036-06-04T23:33:28.256Z
+20:38:56 [consumer] ALERT card_testing C-534246 2036-06-04T23:37:06.565Z
+20:38:56 [consumer] ALERT test_then_cashout C-127848 2036-06-04T23:06:44.318Z
+20:38:56 [consumer] ALERT test_then_cashout C-142413 2036-06-04T23:06:46.058Z
+20:38:56 [consumer] ALERT merchant_burst M-00783 2036-06-04T23:39:00.339Z
+20:38:56 [consumer] ALERT merchant_burst M-17886 2036-06-04T23:39:23.632Z
+20:38:57 [consumer] ALERT card_testing C-245958 2036-06-04T23:43:02.200Z
+20:38:57 [consumer] ALERT card_testing C-153039 2036-06-04T23:43:43.179Z
+20:38:57 [consumer] ALERT test_then_cashout C-679730 2036-06-04T23:16:06.153Z
+20:38:58 [consumer] ALERT card_testing C-419557 2036-06-04T23:48:25.458Z
+20:38:58 [consumer] ALERT test_then_cashout C-192281 2036-06-04T23:18:07.251Z
+20:38:58 [consumer] ALERT test_then_cashout C-574207 2036-06-04T23:18:43.395Z
+20:38:58 [consumer] ALERT test_then_cashout C-249060 2036-06-04T23:21:43.516Z
+20:38:59 [consumer] ALERT test_then_cashout C-656821 2036-06-04T23:28:00.631Z
+20:38:59 [consumer] ALERT test_then_cashout C-916709 2036-06-04T23:28:33.085Z
+20:38:59 [consumer] swipes=199868 duplicates=1042 notes=88 alerts_written=444 alerts_sent=444 alerts_failed=0 errors=0 written_by_pattern={'merchant_burst': 115, 'impossible_travel': 96, 'test_then_cashout': 115, 'card_testing': 118} notes_read=82 notes_travel=66 notes_failed=6 alerts_held=0
+20:39:00 [consumer] EOS: total_events=201130 events_received=201130
+20:39:00 [consumer] ALERT test_then_cashout C-053533 2036-06-04T23:33:00.270Z
+20:39:00 [consumer] DONE written after 445 alerts: {'merchant_burst': 115, 'impossible_travel': 96, 'test_then_cashout': 116, 'card_testing': 118}
+20:39:00 [sender] DONE received after 445 alerts sent, submitting
+20:39:00 [sender] /submit returned 200: {"status":"received","round_id":"prod-20261202T202000Z","student_id":"cku5zp","secs_after_eos":0.7,"on_time":true,"alerts_received":445}
+20:39:00 [consumer] finished: sent 445 alerts, by pattern {'merchant_burst': 115, 'impossible_travel': 96, 'test_then_cashout': 116, 'card_testing': 118}
