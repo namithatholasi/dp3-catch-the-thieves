@@ -22,25 +22,30 @@ import queue
 import threading
 import time
 import traceback
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import httpx
 
 from common import haversine_km, log
 
 NVIDIA_API_KEY = os.environ.get("NVIDIA_API_KEY", "")  # never printed or logged
-LLM_MODEL = os.environ.get("LLM_MODEL", "mistralai/mistral-large-4-1t-a52b")
-# This model "thinks" before answering; "low" keeps that short ("none" isn't accepted by the API)
-LLM_REASONING_EFFORT = os.environ.get("LLM_REASONING_EFFORT", "low")
+LLM_MODEL = os.environ.get("LLM_MODEL", "nvidia/nemotron-3.5-lightning-30b-a3b")
+# Nemotron models "think" before answering unless told not to; thinking took 13+ s per note, without it < 1 s
+LLM_DISABLE_THINKING = os.environ.get("LLM_DISABLE_THINKING", "true") == "true"
+# Only for models that "think" before answering (e.g. "low"); leave empty for models that don't
+LLM_REASONING_EFFORT = os.environ.get("LLM_REASONING_EFFORT", "")
 LLM_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
 
 MATCH_KM = 100           # a swipe within 100 km of the note's city counts as that city
 NOTE_TTL = 60 * 60       # real seconds: longer than a round
 MIN_GAP_SECS = 1.6       # at most ~37 calls a minute, under the free limit of 40
 EOS_WAIT_SECS = 15       # at EOS, wait at most this long for notes still being read
+NOTE_WORKERS = 2         # read 2 notes at a time, so one slow answer can't build a backlog
 
-inbox = queue.Queue()    # notes waiting to be read by the background thread
+inbox = queue.Queue()    # notes waiting to be read by the background threads
 lock = threading.Lock()  # so "is a note pending?" and "note finished" can't interleave
+rate_lock = threading.Lock()  # shared by the workers, so together they stay under the rate limit
+next_call = {"at": 0.0}       # earliest time (time.time()) the next LLM call may start
 stats = {"notes_read": 0, "notes_travel": 0, "notes_failed": 0, "alerts_held": 0}
 send_alerts = None       # set by start(): writes a list of alerts to fraud-alerts
 
@@ -60,14 +65,27 @@ def date_of(ms):
 # ---------- Reading a note with the LLM ----------
 
 PROMPT = """You read notes that credit card holders send to their bank.
-The note was posted at {posted} (UTC). Note: "{text}"
+The note was posted on {posted}. Note: "{text}"
+
+Calendar starting on the posting day:
+{calendar}
 
 Does the note say the card will be used in another city during certain dates?
 Reply with ONLY a JSON object, no other text:
 {{"is_travel": true or false, "city": "city name or null", "lat": latitude or null, "lon": longitude or null,
   "start": "YYYY-MM-DD or null", "end": "YYYY-MM-DD or null"}}
-Give the city's approximate latitude and longitude. Work out relative dates like "today" or
-"through Sunday" from the posting date. If a date has no year, use the posting date's year."""
+Give the city's approximate latitude and longitude. For relative dates like "today" or "through Friday",
+look the date up in the calendar above (the first matching day). If a date has no year, use the posting year."""
+
+CALENDAR_DAYS = 21  # three weeks covers "through next Sunday" and similar
+
+
+def calendar_from(event_time):
+    """'Wed 2039-03-16', 'Thu 2039-03-17', ... so the model looks dates up instead of counting days
+    (a small model got "through Friday" wrong when it had to count)."""
+    first = datetime.fromisoformat(event_time.replace("Z", "+00:00"))
+    days = [first + timedelta(days=i) for i in range(CALENDAR_DAYS)]
+    return ", ".join(day.strftime("%a %Y-%m-%d") for day in days)
 
 
 def parse_reply(text):
@@ -92,17 +110,33 @@ def parse_reply(text):
     }
 
 
+def wait_for_rate_limit():
+    """Space LLM calls MIN_GAP_SECS apart across all workers (the limit is per key, not per thread)."""
+    with rate_lock:
+        now = time.time()
+        if next_call["at"] > now:
+            time.sleep(next_call["at"] - now)
+        next_call["at"] = max(now, next_call["at"]) + MIN_GAP_SECS
+
+
 def read_note(note, tries=2):
     """Ask the LLM about one note. Returns the parsed result, or None if every try failed."""
     body = {
         "model": LLM_MODEL,
         "temperature": 0,  # same note -> same answer
-        "max_tokens": 1000,  # room for the short "thinking" plus the JSON answer
-        "reasoning_effort": LLM_REASONING_EFFORT,
-        "messages": [{"role": "user", "content": PROMPT.format(posted=note["event_time"], text=note["text"])}],
+        "max_tokens": 1000,  # plenty for the JSON answer (and any "thinking", if it's left on)
+        "messages": [{"role": "user", "content": PROMPT.format(
+            posted=datetime.fromisoformat(note["event_time"].replace("Z", "+00:00")).strftime("%A %Y-%m-%d"),
+            text=note["text"],
+            calendar=calendar_from(note["event_time"]),
+        )}],
     }
+    if LLM_DISABLE_THINKING:
+        body["chat_template_kwargs"] = {"enable_thinking": False}
+    if LLM_REASONING_EFFORT:
+        body["reasoning_effort"] = LLM_REASONING_EFFORT  # most models reject this setting, so only when set
     for i in range(tries):
-        time.sleep(MIN_GAP_SECS)  # stay under the rate limit
+        wait_for_rate_limit()
         try:
             started = time.time()
             resp = session.post(LLM_URL, json=body, timeout=30)
@@ -126,6 +160,9 @@ def explained(card, earlier, later, r):
     earlier/later are (txn_id, lat, lon, ms)."""
     for raw in r.lrange(f"notes:{card}", 0, -1):
         note = json.loads(raw)
+        if note.get("unreadable"):
+            return True  # safety net: the LLM couldn't read this card's note, and a note almost always
+                         # means a shared card (unread notes caused ~86 false alarms in a practice round)
         for _, lat, lon, ms in (earlier, later):
             near = haversine_km(lat, lon, note["lat"], note["lon"]) <= MATCH_KM
             if near and note["start"] <= date_of(ms) <= note["end"]:
@@ -187,7 +224,9 @@ def finish_note(note, result, r):
     """Store the note's result; if no more notes are pending for the card, release its held alerts."""
     card = note["card_id"]
     with lock:
-        if result and result["is_travel"]:
+        if result is None:
+            result = {"unreadable": True}  # see the safety net in explained()
+        if result.get("unreadable") or result["is_travel"]:
             r.rpush(f"notes:{card}", json.dumps(result))
             r.expire(f"notes:{card}", NOTE_TTL)
         if r.decr(f"note_pending:{card}") > 0:
@@ -199,7 +238,7 @@ def finish_note(note, result, r):
 
 
 def worker(r):
-    """Read queued notes one at a time, forever."""
+    """Read queued notes, forever (NOTE_WORKERS of these run side by side)."""
     while True:
         note = inbox.get()
         result = None
@@ -228,5 +267,6 @@ def start(r, write_alerts):
     if not enabled():
         log("NVIDIA_API_KEY not set: notes are skipped, pattern 1 alerts are sent as normal", who="notes")
         return
-    log(f"reading notes with {LLM_MODEL}", who="notes")
-    threading.Thread(target=worker, args=(r,), daemon=True).start()
+    log(f"reading notes with {LLM_MODEL}, {NOTE_WORKERS} at a time", who="notes")
+    for _ in range(NOTE_WORKERS):
+        threading.Thread(target=worker, args=(r,), daemon=True).start()
