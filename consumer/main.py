@@ -14,6 +14,7 @@ import json
 import os
 import threading
 import time
+import traceback
 from collections import Counter
 
 import redis
@@ -36,7 +37,8 @@ ROUND_TTL = 60 * 60  # round info (round_id, venue events): 1 hour, longer than 
 REPORT_EVERY = 10    # seconds between metrics log lines
 
 # Running totals, read by the metrics reporter
-stats = {"swipes": 0, "duplicates": 0, "notes": 0, "alerts_written": 0, "written_by_pattern": Counter()}
+stats = {"swipes": 0, "duplicates": 0, "notes": 0, "alerts_written": 0, "errors": 0,
+         "written_by_pattern": Counter()}
 round_info = {"round_id": None}  # filled in when BOS arrives
 
 
@@ -78,14 +80,19 @@ def start_round(bos, r):
 
 def end_round(eos, r, producer):
     """EOS: check anything still waiting, then write DONE so the sender knows every alert is in."""
-    log(f"EOS: total_events={eos['total_events']} events_received={eos.get('events_received')}")
-    write_alerts(producer, detectors.check_at_eos(r))
+    log(f"EOS: total_events={eos.get('total_events')} events_received={eos.get('events_received')}")
+    try:
+        write_alerts(producer, detectors.check_at_eos(r))
+    except Exception:
+        # Still write DONE below, so the sender submits on time (a missed /submit costs 5 points)
+        stats["errors"] += 1
+        log(f"ERROR in the EOS check:\n{traceback.format_exc()}")
 
     done = {
         "type": "DONE",
         "round_id": round_info["round_id"],
         "events_received": eos.get("events_received"),
-        "total_events": eos["total_events"],
+        "total_events": eos.get("total_events"),
     }
     producer.produce(topic=ALERTS_TOPIC, key=None, value=json.dumps(done))
     producer.flush(30)  # make sure every alert and DONE are stored in Kafka
@@ -126,6 +133,25 @@ def handle_message(event, r, producer):
     return False
 
 
+def safe_handle(msg, r, producer):
+    """Handle one Kafka message. If it causes an error, log it and keep going:
+    one bad message shouldn't stop the detector for the rest of the round."""
+    try:
+        event = json.loads(msg.value())
+    except ValueError:
+        stats["errors"] += 1
+        log(f"ERROR: message at offset {msg.offset()} is not JSON, skipped")
+        return False
+    try:
+        return handle_message(event, r, producer)
+    except Exception:
+        stats["errors"] += 1
+        log(f"ERROR handling a {event.get('type')} message (txn {event.get('txn_id')}), skipped:\n"
+            f"{traceback.format_exc()}")
+        # If EOS itself failed, still report the round as over so the stack can finish
+        return event.get("type") == "EOS"
+
+
 def run_detector(r):
     """Read swipes from the start of the topic until EOS."""
     app = Application(
@@ -150,7 +176,7 @@ def run_detector(r):
                 log(f"Kafka error: {msg.error()}")
                 continue
 
-            finished = handle_message(json.loads(msg.value()), r, producer)
+            finished = safe_handle(msg, r, producer)
             # Mark as processed. Offsets are committed to Kafka in batches every few seconds,
             # not once per message, so this doesn't slow the loop down.
             consumer.store_offsets(message=msg)
@@ -167,7 +193,7 @@ def reporter():
         log(
             f"swipes={stats['swipes']} duplicates={stats['duplicates']} notes={stats['notes']} "
             f"alerts_written={stats['alerts_written']} alerts_sent={sender.stats['alerts_sent']} "
-            f"alerts_failed={sender.stats['alerts_failed']} "
+            f"alerts_failed={sender.stats['alerts_failed']} errors={stats['errors']} "
             f"written_by_pattern={dict(stats['written_by_pattern'])} "
             f"notes_read={notes.stats['notes_read']} notes_travel={notes.stats['notes_travel']} "
             f"notes_failed={notes.stats['notes_failed']} alerts_held={notes.stats['alerts_held']}"
