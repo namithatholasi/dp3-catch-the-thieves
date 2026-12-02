@@ -9,20 +9,9 @@ All times are event_time (the simulated clock in each message), never the comput
 """
 
 import json
-import math
-from datetime import datetime, timezone
 
-# ---------- Time helpers ----------
-
-def to_ms(event_time):
-    """'2030-01-08T09:14:01.077Z' -> milliseconds since 1970 (a number we can subtract and sort)."""
-    return round(datetime.fromisoformat(event_time.replace("Z", "+00:00")).timestamp() * 1000)
-
-
-def to_iso(ms):
-    """Milliseconds since 1970 -> '2030-01-08T09:14:01.077Z' (the format the grader expects)."""
-    dt = datetime.fromtimestamp(ms / 1000, tz=timezone.utc)
-    return dt.strftime("%Y-%m-%dT%H:%M:%S.") + f"{int(ms) % 1000:03d}Z"
+import notes
+from common import haversine_km, to_iso, to_ms
 
 
 # ---------- Pattern 2: card testing ----------
@@ -93,17 +82,9 @@ def check_card_testing(swipe, r):
 # Redis: one sorted set per card, inperson:<card_id>. Member "txn_id|lat|lon", score = event_time in ms.
 # A late swipe lands in its correct place, so we compare it with the swipe just BEFORE it and just AFTER it.
 
-EARTH_RADIUS_KM = 6371         # the README's value (Redis GEODIST uses 6372.8, which is why we don't use it)
-MAX_SPEED_KMH = 900
+MAX_SPEED_KMH = 900            # distance uses haversine_km in common.py (Earth radius 6371 km, per the README)
 TRAVEL_COOLDOWN_MS = 60 * 60 * 1000  # one alert per incident: skip new alerts on a card within 1 simulated hour
 INPERSON_TTL = 10 * 60         # real seconds, same reasoning as TINY_TTL
-
-
-def haversine_km(lat1, lon1, lat2, lon2):
-    """Great-circle distance between two points on Earth, in km."""
-    lat1, lon1, lat2, lon2 = map(math.radians, (lat1, lon1, lat2, lon2))
-    a = math.sin((lat2 - lat1) / 2) ** 2 + math.cos(lat1) * math.cos(lat2) * math.sin((lon2 - lon1) / 2) ** 2
-    return 2 * EARTH_RADIUS_KM * math.asin(math.sqrt(a))
 
 
 def is_impossible(earlier, later):
@@ -153,25 +134,32 @@ def check_impossible_travel(swipe, r):
     prev = neighbor(before, member)
     nxt = neighbor(after, member)
 
-    # Each impossible pair is reported on its LATER swipe, as the README asks
-    later_swipes = []
+    # Impossible (earlier, later) pairs. Each is reported on its LATER swipe, as the README asks.
+    pairs = []
     if prev and is_impossible(prev, this):
-        later_swipes.append(this)
+        pairs.append((prev, this))
     if nxt and is_impossible(this, nxt):
-        later_swipes.append(nxt)  # a late swipe can make the swipe after it impossible
+        pairs.append((this, nxt))  # a late swipe can make the swipe after it impossible
 
     alerts = []
-    for later in later_swipes:
+    for earlier, later in pairs:
         if last_alert_ms is not None and abs(later[3] - float(last_alert_ms)) <= TRAVEL_COOLDOWN_MS:
             continue  # same incident as an alert we already sent
-        last_alert_ms = later[3]
-        r.set(alerted_key, later[3], ex=INPERSON_TTL)
-        alerts.append({
+        alert = {
             "pattern": "impossible_travel",
             "card_id": card,
             "txn_ids": [later[0]],
             "event_time": to_iso(later[3]),
-        })
+        }
+        # Ask notes.py: is this explained by a cardholder note, still waiting on a note, or real?
+        decision = notes.check_travel(card, earlier, later, alert, r)
+        if decision == "explained":
+            continue  # a shared card: the note names this city and date
+        last_alert_ms = later[3]
+        r.set(alerted_key, later[3], ex=INPERSON_TTL)
+        if decision == "alert":
+            alerts.append(alert)
+        # "held": notes.py sends it later, once the card's note has been read
     return alerts
 
 
@@ -319,8 +307,10 @@ def check_swipe(swipe, r):
 
 
 def check_at_eos(r):
-    """At EOS every late swipe has arrived, so decide everything still on the waiting list.
-    Patterns 1 and 2 have nothing waiting: they check each swipe the moment it arrives."""
+    """At EOS every late swipe has arrived, so decide everything still waiting:
+    pattern 3's waiting list and any pattern 1 alerts held for a note.
+    Pattern 2 and 4 have nothing waiting: they check each swipe the moment it arrives."""
     alerts = []
     alerts += decide_due_cashouts(r, "+inf")
+    alerts += notes.release_all_held(r)
     return alerts

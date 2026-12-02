@@ -139,6 +139,8 @@ def run_detector(r):
 
     with app.get_consumer() as consumer, app.get_producer() as producer:
         consumer.subscribe([SWIPES_TOPIC])
+        # The note reader runs on its own thread; alerts it releases go through the same fraud-alerts topic
+        notes.start(r, lambda alerts: write_alerts(producer, alerts))
         log("waiting for swipes")
         while True:
             msg = consumer.poll(1)
@@ -166,7 +168,9 @@ def reporter():
             f"swipes={stats['swipes']} duplicates={stats['duplicates']} notes={stats['notes']} "
             f"alerts_written={stats['alerts_written']} alerts_sent={sender.stats['alerts_sent']} "
             f"alerts_failed={sender.stats['alerts_failed']} "
-            f"written_by_pattern={dict(stats['written_by_pattern'])}"
+            f"written_by_pattern={dict(stats['written_by_pattern'])} "
+            f"notes_read={notes.stats['notes_read']} notes_travel={notes.stats['notes_travel']} "
+            f"notes_failed={notes.stats['notes_failed']} alerts_held={notes.stats['alerts_held']}"
         )
 
 
