@@ -66,8 +66,12 @@ def start_round(bos, r):
     """BOS: remember the round_id (every alert needs it) and the venue events (pattern 4)."""
     round_info["round_id"] = bos["round_id"]
     r.set("round:id", bos["round_id"], ex=ROUND_TTL)
+    # venue merchant_id -> list of event start times (a venue can host more than one event a day)
+    starts = {}
     for event in bos.get("venue_events", []):
-        r.hset("venue_events", event["merchant_id"], event["event_start"])
+        starts.setdefault(event["merchant_id"], []).append(event["event_start"])
+    for merchant_id, times in starts.items():
+        r.hset("venue_events", merchant_id, json.dumps(times))
     r.expire("venue_events", ROUND_TTL)
     log(f"BOS: round {bos['round_id']}, {len(bos.get('venue_events', []))} venue events")
 

@@ -8,6 +8,7 @@ main.py adds the round_id and writes each alert to the fraud-alerts topic.
 All times are event_time (the simulated clock in each message), never the computer's clock.
 """
 
+import json
 import math
 from datetime import datetime, timezone
 
@@ -242,6 +243,68 @@ def check_waiting_list(swipe, r):
     return decide_due_cashouts(r, clock["newest_ms"])
 
 
+# ---------- Pattern 4: merchant burst ----------
+# A merchant suddenly sees many DIFFERENT cards in a few minutes, far more than its own normal rate.
+#
+# Redis: one sorted set per merchant, merchant:<merchant_id>. Member = card_id, score = the latest
+# event time that card was seen there. A set can't hold a card twice, so counting members counts
+# distinct cards. No second topic is needed: with 1 partition, this consumer sees every merchant's swipes.
+
+BURST_WINDOW_MS = 5 * 60 * 1000          # short window: 5 simulated minutes
+BASELINE_MS = 3 * 60 * 60 * 1000         # normal rate: the 3 simulated hours before the short window
+MIN_BURST_CARDS = 30                     # "dozens of cards"
+BURST_MULTIPLIER = 5                     # "many times" the merchant's normal rate
+VENUE_BUFFER_MS = 60 * 60 * 1000         # skip venue swipes from 1 hour before to 1 hour after an event
+BURST_COOLDOWN_MS = 60 * 60 * 1000       # one alert per incident: skip a merchant for 1 simulated hour
+MERCHANT_TTL = 10 * 60                   # real seconds, same reasoning as TINY_TTL
+
+
+def is_venue_crowd(swipe, ms, r):
+    """True for a venue swipe within an hour of one of that venue's scheduled events (from BOS)."""
+    if swipe["category"] != "venue":
+        return False
+    starts = r.hget("venue_events", swipe["merchant_id"])
+    if starts is None:
+        return False
+    return any(abs(ms - to_ms(start)) <= VENUE_BUFFER_MS for start in json.loads(starts))
+
+
+def check_merchant_burst(swipe, r):
+    """Record this card at this merchant and alert if the merchant's distinct cards just spiked."""
+    ms = to_ms(swipe["event_time"])
+    if is_venue_crowd(swipe, ms, r):
+        return []  # a crowd before a show, not fraud (and kept out of the venue's normal rate)
+
+    merchant = swipe["merchant_id"]
+    key = f"merchant:{merchant}"
+    alerted_key = f"alerted:merchant_burst:{merchant}"
+    window_start = ms - BURST_WINDOW_MS
+    baseline_start = window_start - BASELINE_MS
+
+    pipe = r.pipeline()
+    pipe.zadd(key, {swipe["card_id"]: ms}, gt=True)  # gt: a late (older) swipe never overwrites a newer time
+    pipe.zremrangebyscore(key, "-inf", f"({baseline_start}")  # drop cards older than we'll ever compare
+    pipe.expire(key, MERCHANT_TTL)
+    pipe.zcount(key, window_start, ms)                    # distinct cards in the last 5 minutes
+    pipe.zcount(key, baseline_start, f"({window_start}")  # distinct cards in the 3 hours before that
+    pipe.get(alerted_key)
+    _, _, _, now_cards, baseline_cards, last_alert_ms = pipe.execute()
+
+    # The normal rate, per 5-minute window: 3 hours holds 36 five-minute windows
+    normal_per_window = baseline_cards / (BASELINE_MS / BURST_WINDOW_MS)
+    if now_cards < MIN_BURST_CARDS or now_cards < BURST_MULTIPLIER * normal_per_window:
+        return []
+    if last_alert_ms is not None and abs(ms - float(last_alert_ms)) <= BURST_COOLDOWN_MS:
+        return []  # same burst we already alerted on
+
+    r.set(alerted_key, ms, ex=MERCHANT_TTL)
+    return [{
+        "pattern": "merchant_burst",
+        "merchant_id": merchant,
+        "event_time": to_iso(ms),  # the swipe that pushed the count over the threshold
+    }]
+
+
 # ---------- Run every detector ----------
 
 def check_swipe(swipe, r):
@@ -249,6 +312,7 @@ def check_swipe(swipe, r):
     alerts = []
     alerts += check_impossible_travel(swipe, r)
     alerts += check_card_testing(swipe, r)  # also stores the tiny-swipe history pattern 3 reads
+    alerts += check_merchant_burst(swipe, r)
     hold_cashout(swipe, r)
     alerts += check_waiting_list(swipe, r)
     return alerts
