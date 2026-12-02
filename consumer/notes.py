@@ -29,7 +29,9 @@ import httpx
 from common import haversine_km, log
 
 NVIDIA_API_KEY = os.environ.get("NVIDIA_API_KEY", "")  # never printed or logged
-LLM_MODEL = os.environ.get("LLM_MODEL", "meta/llama-3.3-70b-instruct")
+LLM_MODEL = os.environ.get("LLM_MODEL", "mistralai/mistral-large-4-1t-a52b")
+# This model "thinks" before answering; "low" keeps that short ("none" isn't accepted by the API)
+LLM_REASONING_EFFORT = os.environ.get("LLM_REASONING_EFFORT", "low")
 LLM_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
 
 MATCH_KM = 100           # a swipe within 100 km of the note's city counts as that city
@@ -70,6 +72,8 @@ Give the city's approximate latitude and longitude. Work out relative dates like
 
 def parse_reply(text):
     """Pull the JSON object out of the model's reply and check it. Raises ValueError if it's malformed."""
+    if not text:
+        raise ValueError("empty reply (the model may have run out of tokens while thinking)")
     start, end = text.find("{"), text.rfind("}")
     if start == -1 or end == -1:
         raise ValueError("no JSON in reply")
@@ -93,15 +97,23 @@ def read_note(note, tries=2):
     body = {
         "model": LLM_MODEL,
         "temperature": 0,  # same note -> same answer
-        "max_tokens": 200,
+        "max_tokens": 1000,  # room for the short "thinking" plus the JSON answer
+        "reasoning_effort": LLM_REASONING_EFFORT,
         "messages": [{"role": "user", "content": PROMPT.format(posted=note["event_time"], text=note["text"])}],
     }
     for i in range(tries):
         time.sleep(MIN_GAP_SECS)  # stay under the rate limit
         try:
+            started = time.time()
             resp = session.post(LLM_URL, json=body, timeout=30)
             resp.raise_for_status()
-            return parse_reply(resp.json()["choices"][0]["message"]["content"])
+            result = parse_reply(resp.json()["choices"][0]["message"]["content"])
+            result["secs"] = round(time.time() - started, 1)  # how long the call took, for the log
+            return result
+        except httpx.HTTPStatusError as e:
+            # The API's error body says why (e.g. a bad setting); it never contains the key
+            log(f"note {note['note_id']} try {i + 1} failed: HTTP {e.response.status_code} "
+                f"{e.response.text[:200]}", who="notes")
         except (httpx.HTTPError, ValueError, KeyError, TypeError) as e:
             log(f"note {note['note_id']} try {i + 1} failed: {type(e).__name__}: {e}", who="notes")
     return None
@@ -200,7 +212,7 @@ def worker(r):
                 if result["is_travel"]:
                     stats["notes_travel"] += 1
                     log(f"note {note['note_id']} card {note['card_id']}: {result['city']} "
-                        f"{result['start']} to {result['end']}", who="notes")
+                        f"{result['start']} to {result['end']} ({result['secs']}s)", who="notes")
         except Exception:
             stats["notes_failed"] += 1
             log(traceback.format_exc(), who="notes")

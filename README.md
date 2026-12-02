@@ -61,7 +61,8 @@ All URLs are environment variables in `docker-compose.yml`:
 | `WS_ENDPOINT` | producer | `practice`, or `production` for the one graded run |
 | `GRADER_URL` | consumer | where `/alert` and `/submit` go |
 | `STUDENT_ID` | consumer | computing ID sent in `/submit` |
-| `LLM_MODEL` | consumer | NVIDIA model for notes, default `meta/llama-3.3-70b-instruct` |
+| `LLM_MODEL` | consumer | NVIDIA model for notes, `mistralai/mistral-large-4-1t-a52b` (NVIDIA retired the free Llama endpoints) |
+| `LLM_REASONING_EFFORT` | consumer | how long the model "thinks" before answering: `low` |
 | `KAFKA_BROKER`, `REDIS_HOST`, `REDIS_PORT` | both | service addresses inside the Docker network |
 
 To point at a different server, change `WS_HOST` and `GRADER_URL` and run `docker compose up` again (images rebuild every time).

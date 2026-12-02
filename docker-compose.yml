@@ -102,7 +102,8 @@ services:
       STUDENT_ID: cku5zp   # your computing ID, sent in /submit
       WS_TOKEN: ${WS_TOKEN:?Set WS_TOKEN in your shell first (see README)}
       NVIDIA_API_KEY: ${NVIDIA_API_KEY:-}   # optional: only needed if you use the LLM for pattern 1
-      LLM_MODEL: meta/llama-3.3-70b-instruct   # the README's most reliable choice
+      LLM_MODEL: mistralai/mistral-large-4-1t-a52b   # the README's llama models' free endpoints were retired (410 Gone)
+      LLM_REASONING_EFFORT: low   # this model thinks before answering; keep it short
     volumes:
       - ./logs:/app/logs   # log files survive `docker compose down`
     networks:
