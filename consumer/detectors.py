@@ -11,7 +11,7 @@ All times are event_time (the simulated clock in each message), never the comput
 import json
 
 import notes
-from common import haversine_km, to_iso, to_ms
+from common import haversine_km, log, to_iso, to_ms
 
 
 # ---------- Pattern 2: card testing ----------
@@ -96,6 +96,17 @@ def is_impossible(earlier, later):
     return km / hours > MAX_SPEED_KMH
 
 
+RETURN_KM = 100  # a pair that STARTS within 100 km of the swipe we flagged is the trip back from it
+
+
+def is_return_trip(earlier, last_alert):
+    """Home (A) -> far away (B) -> home (C): A->B is the fraud, and B->C is also "impossible",
+    but C is the owner. So skip a pair that starts at (or near) the place we already alerted on,
+    after that alert."""
+    near = haversine_km(earlier[1], earlier[2], last_alert["lat"], last_alert["lon"]) <= RETURN_KM
+    return near and earlier[3] >= last_alert["ms"]
+
+
 def parse_member(member, ms):
     """'txn_id|lat|lon' and its score -> (txn_id, lat, lon, ms)."""
     txn_id, lat, lon = member.split("|")
@@ -128,7 +139,9 @@ def check_impossible_travel(swipe, r):
     pipe.zrevrangebyscore(key, ms, "-inf", start=0, num=2, withscores=True)  # this swipe + the one before
     pipe.zrangebyscore(key, ms, "+inf", start=0, num=2, withscores=True)     # this swipe + the one after
     pipe.get(alerted_key)
-    _, _, before, after, last_alert_ms = pipe.execute()
+    _, _, before, after, last_alert = pipe.execute()
+    # The swipe we last alerted on for this card: {"ms": ..., "lat": ..., "lon": ...}, or None
+    last_alert = json.loads(last_alert) if last_alert else None
 
     this = parse_member(member, ms)
     prev = neighbor(before, member)
@@ -143,8 +156,10 @@ def check_impossible_travel(swipe, r):
 
     alerts = []
     for earlier, later in pairs:
-        if last_alert_ms is not None and abs(later[3] - float(last_alert_ms)) <= TRAVEL_COOLDOWN_MS:
+        if last_alert and abs(later[3] - last_alert["ms"]) <= TRAVEL_COOLDOWN_MS:
             continue  # same incident as an alert we already sent
+        if last_alert and is_return_trip(earlier, last_alert):
+            continue  # leaving the place we already flagged: the owner's next swipe, not new fraud
         alert = {
             "pattern": "impossible_travel",
             "card_id": card,
@@ -155,8 +170,12 @@ def check_impossible_travel(swipe, r):
         decision = notes.check_travel(card, earlier, later, alert, r)
         if decision == "explained":
             continue  # a shared card: the note names this city and date
-        last_alert_ms = later[3]
-        r.set(alerted_key, later[3], ex=INPERSON_TTL)
+        last_alert = {"ms": later[3], "lat": later[1], "lon": later[2]}
+        r.set(alerted_key, json.dumps(last_alert), ex=INPERSON_TTL)
+        km = haversine_km(earlier[1], earlier[2], later[1], later[2])
+        hours = (later[3] - earlier[3]) / (1000 * 60 * 60)
+        log(f"travel {decision}: card {card} {km:.0f} km in {hours:.2f} h, "
+            f"{to_iso(earlier[3])} -> {to_iso(later[3])}", who="detector")
         if decision == "alert":
             alerts.append(alert)
         # "held": notes.py sends it later, once the card's note has been read

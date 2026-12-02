@@ -107,6 +107,7 @@ def write_alerts(producer, alerts):
         alert["round_id"] = round_info["round_id"]
         key = alert.get("card_id") or alert.get("merchant_id")
         producer.produce(topic=ALERTS_TOPIC, key=key, value=json.dumps(alert))
+        log(f"ALERT {alert['pattern']} {key} {alert['event_time']}")
         stats["alerts_written"] += 1
         stats["written_by_pattern"][alert["pattern"]] += 1
 
